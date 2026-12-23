@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-23 01:35:17 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `7aaae770af94a23843a1add63bbdbeb58580bc982e744d7674e3b44d3d539545`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-23 01:35:11 UTC** (signed by DigiCert, serial `0x970D2FEF81DA67977CC69D80F700DB4D`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-23 01:35 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #981260 at 2026-12-23 02:16:05 UTC** (block hash `00000000000000000000e0d7807078bbddbc551c1b5f9ab4f5cfcb76d1c66d15`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -21,8 +21,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `7aaae770af94a23843a1add63bbdbeb58580bc982e744d7674e3b44d3d539545`) at **`2026-12-23 01:35:11 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `Goel_The_Osserman_1990_conjecture_is_fully_resolved_v5.pdf.tsr` certifies `Goel_The_Osserman_1990_conjecture_is_fully_resolved_v5.pdf` (SHA-256 `c2406ef8a6a5ede3a7bac9b577254aea5d5f07f6c9ba54a2678db9ca7c32c8ef`) at **`2026-12-23 01:35:11 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `7aaae770af94a23843a1add63bbdbeb58580bc982e744d7674e3b44d3d539545`) — **Pending Bitcoin confirmation — submitted 2026-12-23 01:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `Goel_The_Osserman_1990_conjecture_is_fully_resolved_v5.pdf.ots` certifies `Goel_The_Osserman_1990_conjecture_is_fully_resolved_v5.pdf` (SHA-256 `c2406ef8a6a5ede3a7bac9b577254aea5d5f07f6c9ba54a2678db9ca7c32c8ef`) — **Pending Bitcoin confirmation — submitted 2026-12-23 01:35 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `7aaae770af94a23843a1add63bbdbeb58580bc982e744d7674e3b44d3d539545`) — **Confirmed in Bitcoin block #981260 at `2026-12-23 02:16:05 UTC`** (block `00000000000000000000e0d7807078bbddbc551c1b5f9ab4f5cfcb76d1c66d15`).
+- **OpenTimestamps (`.ots`):** `Goel_The_Osserman_1990_conjecture_is_fully_resolved_v5.pdf.ots` certifies `Goel_The_Osserman_1990_conjecture_is_fully_resolved_v5.pdf` (SHA-256 `c2406ef8a6a5ede3a7bac9b577254aea5d5f07f6c9ba54a2678db9ca7c32c8ef`) — **Confirmed in Bitcoin block #981260 at `2026-12-23 02:16:05 UTC`** (block `00000000000000000000e0d7807078bbddbc551c1b5f9ab4f5cfcb76d1c66d15`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25548483
