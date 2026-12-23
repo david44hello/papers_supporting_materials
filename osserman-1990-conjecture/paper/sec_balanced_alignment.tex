@@ -1,0 +1,212 @@
+
+\subsection{Alignment criteria for quadratic normal forms}
+\label{sec:balanced-alignment}\label{sec:zs-tools}
+
+We work in Setting~(T) of Appendix~\ref{sec:common-lemmas}, with all
+eight coefficient directions; over $\mathbb C$, the transpose is that of
+the complex-bilinear extension.  As in
+Section~\ref{sec:coherent-transpose}, write $B(a)g=N_ga$.  Since
+$\rank B(a)=8$ for $a\ne0$,
+\begin{equation}\label{eq:balanced-nonsingular}
+ N_g:\R^8\longrightarrow V\quad\text{is injective for every }g\ne0.
+\end{equation}
+Put $x_0=Kg_0$.  As $K^TB(a)g_0=-K^TLa=0$, skewness makes $g_0$
+orthogonal to the image of $K^TB(a)$, so
+\begin{equation}\label{eq:balanced-tangency}
+ \operatorname{Im}B(a)\subset x_0^\perp,
+ \qquad \langle Kg,B(a)g\rangle=0.
+\end{equation}
+
+\subsubsection{Balanced normal forms}
+
+\begin{proposition}\label{prop:balanced-alignment}
+Suppose that $q$ is a positive definite quadratic form on $\R^8$ and $h$
+is a real quadratic form, with eigenvalues
+$\lambda_1\le\cdots\le\lambda_8$ relative to $q$.  Assume there are
+constant symmetric endomorphisms $D_0,D_1$ of $V$ and real linear maps
+$u,v:\R^8\to V$ such that
+\begin{equation}\label{eq:balanced-normal-form}
+ G(a)=h(a)D_0+q(a)D_1+u(a)u(a)^T-v(a)v(a)^T
+\end{equation}
+(a \emph{balanced normal form}).  If $\lambda_2<\lambda_7$, then $\operatorname{Im}B(a)=E$ for every
+nonzero real $a$.
+\end{proposition}
+\begin{proof}
+Write $D(t)=D_1+tD_0$.  Fix $b\in V$; the solution space
+$A_b\subset\R^8$ of $\langle b,u(a)\rangle=0$ has codimension at most
+one, and on $A_b\setminus\{0\}$ positivity of
+\eqref{eq:balanced-normal-form} gives
+$q(a)\langle D(h(a)/q(a))b,b\rangle\ge\langle b,v(a)\rangle^2\ge0$.
+By the min--max principle the minimum of $h/q$ on $A_b$ is at most
+$\lambda_2$ and its maximum is at least $\lambda_7$, and its range is an
+interval; as $b$ was arbitrary, $D(t)\succeq0$ for every
+$t\in[\lambda_2,\lambda_7]$ (the test vector $a$ may depend on $b$).  By Lemma~\ref{lem:cl-a}, $D(t)$ has
+one image $\mathcal F$ for all interior $t$; let $r=\dim\mathcal F$.  The set
+$\mathcal S=\{a\ne0:\lambda_2<h(a)/q(a)<\lambda_7\}$ is nonempty and open.
+For $a\in\mathcal S$ put $G_+(a)=q(a)D(h(a)/q(a))+u(a)u(a)^T$.  Both $G_+(a)$ and
+$G(a)=G_+(a)-v(a)v(a)^T$ are positive semidefinite; testing a vector in
+$\ker G_+(a)$ shows $v(a)\in\operatorname{Im}G_+(a)$.  As $G(a)$ has rank eight,
+$\rank G_+(a)$ is eight or nine, and $r\le\rank G_+(a)\le r+1$, so $7\le r\le9$.
+
+If $r=9$, then $u(a)\in\mathcal F$ for $a\in\mathcal S$, since otherwise $G_+(a)$ would
+have rank ten and subtracting a rank-one matrix could not give rank
+eight.  So $v(a)\in\mathcal F$ and $\operatorname{Im}G(a)\subset\mathcal F$; over the
+reals $\operatorname{Im}G(a)=\operatorname{Im}B(a)$, and since $B$ is
+linear its image lies in $\mathcal F$ for every $a$.
+Lemma~\ref{lem:cl-b}(2) with $U=\R^8$ applies.
+
+Suppose $r\in\{7,8\}$, and let $\pi:V\to\mathcal F^\perp$ be the orthogonal
+projection.  For $a\in\mathcal S$,
+\[
+ (\pi B(a))(\pi B(a))^T
+   =(\pi u(a))(\pi u(a))^T-(\pi v(a))(\pi v(a))^T\succeq0 .
+\]
+A positive semidefinite difference of two matrices of rank at most one
+has rank at most one, since a vector orthogonal to $\pi u(a)$ is then
+orthogonal to $\pi v(a)$.  So every two-minor of the linear matrix
+$\pi B(a)$ vanishes on $\mathcal S$, hence identically, and by
+Lemma~\ref{lem:cl-j} the matrices $\pi B(a)$ have a common image line or
+a common row line.
+
+In the common-image case the images of $B$ lie in $\mathcal F$ plus one fixed
+line, a space of dimension at most nine, and Lemma~\ref{lem:cl-b}(2)
+applies again.  In the common-row case there is a fixed nonzero
+covector $e^*$ on the $g$-space $\R^8$ (the domain of $B(a)$) with
+$\pi B(a)=w(a)e^*$, so
+$N_g(\R^8)\subset\mathcal F$ for every nonzero $g\in\ker e^*$.  Injectivity
+\eqref{eq:balanced-nonsingular} excludes $r=7$ and gives
+$N_g(\R^8)=\mathcal F$ when $r=8$, and \eqref{eq:balanced-tangency} gives
+$\mathcal F\perp K(\ker e^*)$ and $\mathcal F\perp x_0$.  If $g_0\notin\ker e^*$, these
+spaces span $E^\perp$, so $\mathcal F=E$; if $g_0\in\ker e^*$, the identity
+$N_{g_0}=-L$ gives $\mathcal F=E$ directly.  In either case $\pi=KK^T$, so the
+skew map $K^TB(a)$ has rank at most one and is therefore zero, and rank
+eight gives the result.
+\end{proof}
+
+\begin{proposition}\label{prop:balanced-spectral-applications}
+Let $q,h$ be as in Proposition~\ref{prop:balanced-alignment} and
+suppose that \eqref{eq:balanced-normal-form} holds.  Then
+$\operatorname{Im}B(a)=E$ for every nonzero real $a$ in either of the
+following situations:
+\begin{enumerate}
+\item Every eigenvalue of $h$ relative to $q$ has multiplicity at most five.
+\item There is a $q$-orthogonal decomposition $\R^8=W\oplus Z$, with
+$\dim W=6$, $\dim Z=2$, such that
+$h=\lambda q+\rho$, where $\rho$ vanishes on $W$ and its restriction
+to $Z$ is definite.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+Equality $\lambda_2=\lambda_7$ would require an eigenvalue of
+multiplicity at least six, which the first situation excludes.  In the
+second, $\lambda$ is an extreme eigenvalue of multiplicity six: if
+$\rho|_Z$ is positive definite, $\lambda_2=\lambda<\lambda_7$, and if it
+is negative definite, $\lambda_2<\lambda=\lambda_7$.  In both situations
+$\lambda_2<\lambda_7$, and Proposition~\ref{prop:balanced-alignment}
+applies.
+\end{proof}
+
+\subsubsection{Unbalanced forms and vanishing on a stratum}
+
+\begin{proposition}[Unbalanced normal form]\label{prop:zs-unbalanced}
+Let $h,q$ be independent real quadratic forms on $\R^8$, with $q$
+positive definite.  Suppose that $D_0,D_1$ are constant symmetric
+endomorphisms of $V$, $u\in V$ is a fixed nonzero vector, and
+$b:\R^8\to V$ is quadratic, such that
+\[
+ G(a)=h(a)D_0+q(a)D_1+u\,b(a)^T+b(a)u^T
+\]
+(an \emph{unbalanced normal form}).  Then $\operatorname{Im}B(a)=E$ for every nonzero real $a$.
+\end{proposition}
+\begin{proof}
+Compress to $u^\perp$: the term $ub^T+bu^T$ compresses to zero, so the
+compression is $G_\perp(a)=h(a)D_0^\perp+q(a)D_1^\perp$, where
+$D_i^\perp$ are the compressions of $D_i$; it is positive semidefinite
+of rank at most eight.  On $q=1$ the quotient $h/q$ ranges over a
+nondegenerate closed interval $I$, so $D_1^\perp+tD_0^\perp\succeq0$ for
+$t\in I$, and by Lemma~\ref{lem:cl-a} its image for interior $t$ is
+$\mathcal F=\operatorname{Im}D_0^\perp+\operatorname{Im}D_1^\perp$, of dimension
+at most eight.  Hence $\operatorname{Im}G_\perp(a)\subset\mathcal F$ for every
+$a$, endpoint values included.  Positivity of $G(a)$ puts its cross
+block in $\operatorname{Im}G_\perp(a)$, since a vector in the kernel of
+a positive semidefinite principal block is annihilated by the
+corresponding cross block; so $\operatorname{Im}G(a)\subset\R u+\mathcal F$.  Over
+the reals $\operatorname{Im}G(a)=\operatorname{Im}B(a)$, and
+$\dim(\R u+\mathcal F)\le9$, so Lemma~\ref{lem:cl-b}(2) with $U=\R^8$ applies.
+\end{proof}
+
+For the stratum statement, choose coefficient coordinates
+$\R^8=W\oplus Z$ with $\dim W=m\in\{4,5\}$ and
+\[
+ q(x,z)=|x|^2+|z|^2,\qquad h(x,z)=\lambda q(x,z)+\rho(z),
+\]
+where $\rho$ is a nondegenerate real quadratic form on $Z$ of any
+signature.  Let
+\[
+ \mathcal A=\{(x,z)\in\mathbb C^8:q(x,z)=\rho(z)=0\},
+ \qquad
+ \Sigma=\{(x,0):|x|^2=0\},
+\]
+and assume $\rank G\le2$ at every point of $\mathcal A$, singular points
+included.  In the residue construction
+this follows from the generic rank bound on every component, since the
+three-minors are polynomials.
+
+\begin{proposition}[Vanishing on a multiplicity-four or -five stratum]
+\label{prop:zs-vanishing}
+In this setting, if $G$ vanishes on $\Sigma$, then
+$\operatorname{Im}B(a)=E$ for every nonzero real $a$.
+\end{proposition}
+
+\begin{proof}
+Lemma~\ref{lem:cl-g} applies with $w=m$: its hypotheses (i) and (ii)
+are the vanishing on $\Sigma$ and the rank bound on
+$\mathcal A=V(q,\rho)$.  If $m=5$, then $\dim Z=3$ and
+Lemma~\ref{lem:cl-g}(3) gives the result.
+
+Let $m=4$, let $T$ be the skew linear map of Lemma~\ref{lem:cl-g}(1),
+with $K^TB(x,z)=T(z)$, and let $\Gamma_1,\Gamma_2,\Gamma_3$ be its
+operators for an orthonormal basis of the orthogonal complement of
+$x_*$ in $W$.  For a complex null vector $z_0$ of $\rho$
+with $T(z_0)\ne0$, Lemma~\ref{lem:cl-g}(2) gives a two-dimensional image
+$U=\operatorname{Im}T(z_0)^T$, invariant under each $\Gamma_i$, with
+$\tr(\Gamma_i|_U)=0$.  A skew map with image $U$ corresponds to a
+bivector in $\bigwedge^2U$, on which $\Gamma_i$ acts by its trace, that
+is, by zero; in matrix terms
+\[
+ \Gamma_iT(z_0)+T(z_0)\Gamma_i^T=\Gamma_iT(z_0)-T(z_0)\Gamma_i=0 .
+\]
+This also holds when $T(z_0)=0$.  Each commutator is linear in $z$, and
+the null cone of the nondegenerate rank-four form $\rho$ spans
+$Z_{\mathbb C}$, so $T(z)$ commutes with all three $\Gamma_i$ for every
+$z$.
+
+The radial identity in \eqref{eq:cl-setting} gives $T(z)g_0=0$, and
+commutation with $\Gamma_1,\Gamma_2$ makes $T(z)$ vanish on the real
+four-space
+$\mathcal X_0=\operatorname{span}_{\R}\{g_0,\Gamma_1g_0,\Gamma_2g_0,\Gamma_1\Gamma_2g_0\}$,
+whose spanning vectors divided by $\norm{g_0}$ are orthonormal by the
+relations of Lemma~\ref{lem:cl-g}(1).  The spaces $\mathcal X_0$ and $\mathcal X_0^\perp$
+are invariant under $\Gamma_1,\Gamma_2$, and skewness makes $T$ preserve
+$\mathcal X_0^\perp$.  On this four-dimensional complement $\Gamma_1,\Gamma_2$
+give the left action of the quaternions on a quaternionic line; a
+commuting real endomorphism is right multiplication by a quaternion,
+and skew-adjointness makes the quaternion imaginary.  Explicitly, for a
+unit $v\in \mathcal X_0^\perp$ a commuting map is determined by its value at $v$
+in the basis $v,\Gamma_1v,\Gamma_2v,\Gamma_1\Gamma_2v$, and skewness
+removes its $v$ coefficient.  Hence there are real linear forms
+$t_1,t_2,t_3$ on $Z$ with
+\begin{equation}\label{eq:zs-quaternion-square}
+ \left.T(z)^2\right|_{\mathcal X_0^\perp}=-\tau(z)I,\qquad \tau=t_1^2+t_2^2+t_3^2.
+\end{equation}
+
+By Lemma~\ref{lem:cl-g}(2), $\rank T(z)\le2$ whenever $\rho(z)=0$ over
+$\mathbb C$.  If $\tau(z)\ne0$ at such a point,
+\eqref{eq:zs-quaternion-square} would make $T(z)$ invertible on
+$\mathcal X_0^\perp$, of rank four.  So $\tau$ vanishes on the irreducible
+rank-four quadric $\rho=0$; both have degree two, so $\tau=c\rho$ with
+$c$ real, and $\rank\tau\le3<4=\rank\rho$ forces $c=0$.  A real sum of
+three squares vanishes identically only if each $t_i$ is zero, so
+$T=0$.  The lower projection of $B$ is therefore zero, and rank eight
+gives $\operatorname{Im}B(a)=E$.
+\end{proof}

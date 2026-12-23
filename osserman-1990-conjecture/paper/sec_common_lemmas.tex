@@ -1,0 +1,305 @@
+
+\subsection{Auxiliary lemmas on the transpose pencil}
+\label{sec:common-lemmas}
+
+This subsection collects arguments used in several of the later case
+exclusions. Throughout, $\nu=8$, the anchor is regular, and the
+transpose pencil of Section~\ref{sec:coherent-transpose} is written
+$B(a)$, with Gram matrix $G(a)=B(a)B(a)^T$. By Lemma~\ref{lem:cp-L20}
+and \eqref{eq:cp-radial-skew} it satisfies the following conditions.
+
+\medskip\noindent\textbf{Setting (T).}
+$V=\R^{16}=E\oplus E^\perp$ with $\dim E=8$; the map
+$B:\R^8\to\operatorname{Hom}(\R^8,V)$ is real linear and
+$\rank B(a)=8$ for every real $a\ne0$; there are a linear isomorphism
+$L:\R^8\to E$, an isometry $K:\R^8\to E^\perp$ and a vector
+$g_0\ne0$ such that
+\begin{equation}\label{eq:cl-setting}
+ B(a)g_0=-La,\qquad K^TB(a)\ \text{is skew-symmetric}\qquad(a\in\R^8).
+\end{equation}
+At a regular anchor $X$ one takes $E=E_X$, $L=M_X$, $K=K_X$ and
+$g_0=g_X$. A real linear change of the coefficient variable $a$
+preserves (T), with $L$ replaced by its composite with the change;
+$L$ need not stay an isometry. On coefficient subspaces we write $|x|^2$
+for a Euclidean quadratic form and also for its complex-bilinear
+extension to complex vectors.
+
+\subsubsection{Positive semidefinite pencils}
+
+\begin{lemma}\label{lem:cl-a}
+Let $D_0,D_1$ be real symmetric matrices and let $I\subset\R$ be an
+interval with nonempty interior such that $D(t)=D_1+tD_0\succeq0$ for
+all $t\in I$. Then $\ker D(t)=\ker D_0\cap\ker D_1$ for every interior
+point $t$ of $I$. Hence $D(t)$ has one image
+$\mathcal F=\operatorname{Im}D_0+\operatorname{Im}D_1$ for all interior $t$.
+If $\rank D(t)=\rank D(t')$ for an endpoint $t$ and an interior point
+$t'$, then $\ker D(t)=\ker D_0\cap\ker D_1$ as well.
+\end{lemma}
+\begin{proof}
+The kernel of a sum of two positive semidefinite matrices is the
+intersection of their kernels. An interior point $t$ is a strict convex combination of two points
+$t_1<t<t_2$ of $I$, and $D$ is affine in $t$, so
+$\ker D(t)=\ker D(t_1)\cap\ker D(t_2)$. A vector killed by $D(t_1)$
+and $D(t_2)$ with $t_1\ne t_2$ is killed by $D_0$ and $D_1$; the
+converse inclusion is clear. For symmetric matrices
+$(\ker D_0\cap\ker D_1)^\perp=\operatorname{Im}D_0+\operatorname{Im}D_1$.
+At an endpoint $\ker D(t)\supseteq\ker D_0\cap\ker D_1$, and equal
+ranks give equality.
+\end{proof}
+
+\begin{lemma}\label{lem:scalar-span-fixed-image}
+Let $C(a)$, $a\in\R^n$, be a real symmetric matrix of any size whose
+entries are quadratic forms in $a$, positive semidefinite of one fixed
+positive rank for every $a\ne0$. Suppose that its scalar quadratic entries span a real vector
+space of dimension at most three and $n\ge3$, or of dimension at most
+two and $n\ge2$. Then $\operatorname{Im}C(a)$ is independent of $a\ne0$.
+\end{lemma}
+\begin{proof}
+The form $q(a)=\tr C(a)$ is positive definite and lies in the
+scalar-entry span; choose quadratic forms $p,r$, possibly zero, such
+that $q,p,r$ span a space containing that span, and write
+$C=qD_0+pD_1+rD_2$ with constant symmetric $D_i$. After a real change
+of coordinates $q(a)=\norm a^2$. If the span has dimension at most
+three and $n\ge3$, the joint range of $(p,r)$ on the unit sphere is
+convex by Brickman's theorem \cite[Theorem~1.1]{MartinezLegaz2005}, so
+$\{C(a):q(a)=1\}$ is convex. If the span has dimension at most two
+(so $r=0$) and $n\ge2$, the range of $p$ on the connected unit sphere
+is an interval, with the same consequence.
+The midpoint of two members of this convex family is a member of the
+same rank, so the two members have the same kernel, as in the proof of
+Lemma~\ref{lem:cl-a}. Symmetry gives a common image, and homogeneity
+extends it to all $a\ne0$.
+\end{proof}
+
+\begin{remark}\label{rem:scalar-span-radial}
+If $C=G$ for a pencil in Setting~(T), the fixed image in
+Lemma~\ref{lem:scalar-span-fixed-image} is $E$, by
+Lemma~\ref{lem:cl-b}(1) with $U=\R^8$; over the reals
+$\operatorname{Im}G(a)=\operatorname{Im}B(a)$.
+\end{remark}
+
+\subsubsection{Fixed images and the Jacobi image}
+
+\begin{lemma}\label{lem:cl-h}
+The Pfaffian $A_{12}A_{34}-A_{13}A_{24}+A_{14}A_{23}$ of real skew
+$4\times4$ matrices is a quadratic form of signature $(3,3)$. Hence no
+four-dimensional real space of skew $4\times4$ matrices consists, apart
+from $0$, of invertible matrices.
+\end{lemma}
+\begin{proof}
+Each of the three products is a hyperbolic plane in its two variables,
+so the form has signature $(3,3)$. A four-dimensional space whose nonzero
+members are invertible carries a nowhere-vanishing restriction of the
+Pfaffian, which would then be definite on a four-dimensional subspace;
+a form of signature $(3,3)$ has none.
+\end{proof}
+
+\begin{lemma}\label{lem:cl-b}
+Let $B$ be as in Setting~(T) and let $U\subset\R^8$ be a real subspace.
+\begin{enumerate}
+\item If $\operatorname{Im}B(a)=V_1$ for all $a\in U\setminus\{0\}$, with
+ $V_1$ fixed, and $\dim U\ge4$, then $V_1=E$.
+\item If $\operatorname{Im}B(a)\subset V_1$ for all $a\in U\setminus\{0\}$,
+ with $V_1$ fixed, $\dim V_1\le9$ and $\dim U\ge7$, then
+ $\operatorname{Im}B(a)=E$ for every $a\in U\setminus\{0\}$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+In both parts the radial identity in \eqref{eq:cl-setting} gives
+$L(U)\subset V_1\cap E$. Put $\mathcal W=K^TV_1$; then
+$\dim\mathcal W=\dim V_1-\dim(V_1\cap E)\le\dim V_1-\dim U$, and the skew map
+$K^TB(a)$ has image in $\mathcal W$ for $a\in U$.
+
+(1) Here $\dim\mathcal W\le4$, and $K^TB(a)$ has image exactly
+$\mathcal W$ for every nonzero $a\in U$. A skew map with image
+$\mathcal W$ vanishes on $\mathcal W^\perp$ and is invertible on
+$\mathcal W$, so $r=\dim\mathcal W\in\{0,2,4\}$. If $r=2$, the linear
+map $a\mapsto K^TB(a)$ sends $U$ into the one-dimensional space of skew
+maps supported on $\mathcal W$, so it has a nonzero kernel,
+contradicting rank two. If $r=4$, then $\dim U=4$ and
+$a\mapsto K^TB(a)|_{\mathcal W}$ embeds $U$ as a four-dimensional space
+of invertible skew maps of $\mathcal W$, which
+Lemma~\ref{lem:cl-h} excludes. Hence $r=0$, so $V_1\subset E$, and
+$\dim V_1=8$ gives $V_1=E$.
+
+(2) Here $\dim\mathcal W\le2$, so every $K^TB(a)$ with $a\in U$ lies in a
+space of skew maps of dimension at most one. Since $\dim U\ge2$, some
+$a_0\ne0$ in $U$ has $K^TB(a_0)=0$; then $\operatorname{Im}B(a_0)=E$
+by rank eight, so $E\subset V_1$ and $\dim\mathcal W\le1$. A skew map with image
+of dimension at most one is zero, so $K^TB(a)=0$ on $U$, and rank eight
+gives the assertion.
+\end{proof}
+
+\begin{lemma}\label{lem:cl-j}
+A linear space of matrices over a field, all of rank at most one, either
+has all images in one fixed line or has all rows in one fixed line.
+\end{lemma}
+\begin{proof}
+Write two nonzero members as $w_1e_1^*$ and $w_2e_2^*$. If $w_1,w_2$
+are independent, rank at most one of the sum forces $e_1,e_2$ to be
+proportional; a third member $w_3e_3^*$ has $w_3$ independent of $w_1$
+or of $w_2$, so the same argument makes $e_3$ proportional to $e_1$ or to
+$e_2$, hence to both. If no such pair exists, the image line is common.
+\end{proof}
+
+\subsubsection{Isotropic lines of a rank-two Gram matrix}
+
+\begin{lemma}\label{lem:cl-k}
+Let $A\subset\mathbb P^7_{\mathbb C}$ be an irreducible variety in the
+coefficient space on which $G$ has generic rank two, and let $\Bbbk$ be
+its function field (or that of its affine cone). Then
+$K_0=\ker B$ over $\Bbbk$ is a totally isotropic three-space for the
+standard bilinear form on $\Bbbk^8$, and $B$ induces an isometry from
+$K_0^\perp/K_0$ onto $\operatorname{Im}G$ with the pairing
+$\langle Gx,Gx'\rangle=x^TGx'$. This binary pairing has determinant
+class $-1$ and is hyperbolic over $\Bbbk$. If $A$ is real-defined, the
+same holds over its real function field; then its two isotropic lines
+are individually defined over the reals.
+\end{lemma}
+\begin{proof}
+Lemma~\ref{lem:cp-complex-ranks} gives $\rank G=2\rank B-8$, so
+$\rank B=5$ and $K_0$ has dimension three; it is totally isotropic by
+the same lemma. Since $\operatorname{Im}B^T=K_0^\perp$, we have
+$\operatorname{Im}G=B(K_0^\perp)$ and
+$x^TGx'=(B^Tx)^T(B^Tx')$, which is the stated isometry. The standard
+form on $\Bbbk^8$ is the orthogonal sum of three hyperbolic planes
+containing $K_0$ and of $K_0^\perp/K_0$; its determinant class is $1$,
+so that of $K_0^\perp/K_0$ is $-1$. A nondegenerate binary form of
+determinant class $-1$ is hyperbolic. For a real-defined $A$ the same
+computation runs over the real function field.
+\end{proof}
+
+\begin{lemma}\label{lem:cl-c}
+Let $S$ be a normal standard graded domain over $\mathbb C$ with
+degree-zero part $\mathbb C$, and let $C$ be a symmetric $N\times N$
+matrix of homogeneous quadratic elements of $S$ with generic rank two,
+whose induced pairing $\langle Cx,Cx'\rangle=x^TCx'$ on its image is
+hyperbolic over $\operatorname{Frac}(S)$. Suppose
+that the saturated rank-one submodules of $S^N$ along its two isotropic
+lines are principal. Then
+\begin{equation}\label{eq:cl-extracted}
+ C=t\,(pr^T+rp^T)
+\end{equation}
+with homogeneous $t\in S$ and homogeneous vectors $p,r$ of degrees
+$d_p,d_r\ge0$, and $\deg t+d_p+d_r=2$. If moreover
+$S=S_\R\otimes_\R\mathbb C$ for a geometrically integral normal
+standard graded real domain $S_\R$, the entries of $C$ lie in $S_\R$,
+and the pairing is hyperbolic over $\operatorname{Frac}(S_\R)$, then
+$p,r,t$ may be taken real, and over $S_\R$
+\begin{equation}\label{eq:cl-real-forms}
+ C=uu^T-vv^T\qquad\text{or}\qquad C=cb^T+bc^T,
+\end{equation}
+with $u,v$ homogeneous linear, or $c$ a nonzero constant vector and $b$
+homogeneous quadratic.
+\end{lemma}
+\begin{proof}
+The scaling $\sigma_\tau:a\mapsto\tau a$, $\tau\in\mathbb C^*$,
+multiplies $C$ by $\tau^2$ and so permutes the two isotropic lines.
+The stabilizer of a line has index at most two, and the divisible group
+$\mathbb C^*$ has no subgroup of index two, so each saturated module is
+$\sigma_\tau$-stable and therefore graded. A principal graded rank-one
+module has a homogeneous generator (graded Nakayama at $S_{>0}$); call
+the two generators $p,r$. Over the fraction field,
+$\operatorname{Im}C$ is spanned by $p,r$, so $C=[p\ r]\,M\,[p\ r]^T$
+with $M$ symmetric and invertible; in the basis $(p,r)$ the induced
+pairing has Gram matrix $M^{-1}$, and isotropy of $p$ and $r$ makes
+$M^{-1}$, hence $M$, antidiagonal: $C=t(pr^T+rp^T)$ with
+$0\ne t\in\operatorname{Frac}(S)$. At each
+height-one prime both generators are primitive, so their reductions are
+nonzero, and $pr^T+rp^T$ has a nonzero reduction in characteristic
+zero (if $u\ne0$ and $uv^T+vu^T=0$, a nonzero coordinate of $u$, its
+diagonal entry and its row force $v=0$). Hence some entry of
+$pr^T+rp^T$ is a local unit, $t$ has no negative height-one valuation,
+and normality gives $t\in S$. Homogeneity gives the degree identity.
+
+In the real case the two lines are individually real-defined, so
+conjugation preserves each saturated module and changes its generator
+by a unit of $S$, a nonzero constant; conjugating twice shows it has
+modulus one, and a constant phase makes the generator real. Then $t$ is
+real. If $d_p,d_r>0$, both equal one and $t$ is a real constant;
+with $u=(tp+r)/\sqrt2$ and $v=(tp-r)/\sqrt2$ one has
+$t(pr^T+rp^T)=uu^T-vv^T$. Otherwise one generator is a constant $c$
+and the other, multiplied by $t$, is a quadratic $b$.
+\end{proof}
+
+\subsubsection{Complex arcs through a quadric stratum}
+
+\begin{lemma}\label{lem:cl-g}
+Let $B$ be as in Setting~(T). Split the coefficient space as
+$\R^8=W\oplus Z$, $a=(x,z)$, with $w=\dim W\ge4$, put
+$q(x,z)=|x|^2+|z|^2$ for Euclidean norms on $W$ and $Z$, and let $\rho$
+be a real quadratic form on $Z$. Extend $|\cdot|^2$ complex bilinearly,
+and suppose:
+\begin{enumerate}
+\item[(i)] $G$ vanishes on $\Sigma=\{(x,0):|x|^2=0\}\subset W_{\mathbb C}$;
+\item[(ii)] $\rank G\le2$ at every point of
+ $V(q,\rho)\subset(W\oplus Z)_{\mathbb C}$.
+\end{enumerate}
+Then the following hold.
+\begin{enumerate}
+\item $\operatorname{Im}B(x,0)=E$ for every real $x\in W\setminus\{0\}$,
+ and $K^TB(x,z)=T(z)$ for a real linear map $T$ from $Z$ to skew
+ matrices. For a real unit $x_*\in W$ the matrix $S=B(x_*,0)$ maps
+ $\R^8$ onto $E$, and $\Xi(x)=S^{-1}B(x,0)$ satisfies
+ $\Xi(x)^T\Xi(x)=\Xi(x)\Xi(x)^T=|x|^2I$ and $\Xi(x_*)=I$; the operators
+ $\Gamma_y=\Xi(y)$, $y\in W$, $y\perp x_*$, satisfy $\Gamma_y^T=-\Gamma_y$
+ and $\Gamma_y\Gamma_{y'}+\Gamma_{y'}\Gamma_y=-2\langle y,y'\rangle I$.
+\item For every nonzero complex $z_0\in Z_{\mathbb C}$ with $\rho(z_0)=0$,
+ either $T(z_0)=0$, or $U=\operatorname{Im}T(z_0)^T\subset\mathbb C^8$ has
+ dimension two, is invariant under every $\Gamma_y$, and
+ $\tr(\Gamma_y|_U)=0$.
+\item If $w\ge5$, $\dim Z\ge2$ and $\rho$ is nondegenerate, then $T=0$
+ and $\operatorname{Im}B(a)=E$ for every real $a\ne0$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(1) The quadric $|x|^2=0$ in $W_{\mathbb C}$ is irreducible, so by (i)
+every entry of $G(x,0)$ is a multiple of $|x|^2$:
+$G(x,0)=|x|^2D$ with $D$ real symmetric, positive semidefinite of rank
+eight. All real $x\ne0$ in $W$ give the same image $\operatorname{Im}D$,
+which is $E$ by Lemma~\ref{lem:cl-b}(1). Thus $K^TB(x,0)=0$ and
+$K^TB(x,z)=K^TB(0,z)=T(z)$, skew by \eqref{eq:cl-setting}. Since
+$SS^T=G(x_*,0)=D$, we get $\Xi(x)\Xi(x)^T=|x|^2I$; for square matrices
+also $\Xi(x)^T\Xi(x)=|x|^2I$. Polarizing at $x_*+y$ and $y+y'$ gives the
+relations for $\Gamma_y$.
+
+(2) Fix also a nonzero complex $x_0\in W_{\mathbb C}$ with $|x_0|^2=0$.
+As the gradient of $|x|^2$ at $x_0$ is nonzero, there is an analytic
+arc $x(t)=x_0+O(t^2)$ with $|x(t)|^2=-t^2|z_0|^2$, so
+$a(t)=(x(t),tz_0)\in V(q,\rho)$ and $G(a(0))=0$ by (i). The coefficient
+of $t$ in $G(a(t))$ is
+$G_1=B(x_0,0)B(0,z_0)^T+B(0,z_0)B(x_0,0)^T$. The three-minors of
+$G(a(t))$ vanish by (ii), so their $t^3$ coefficients give
+$\rank G_1\le2$. In the splitting $V=E\oplus E^\perp$ the lower
+diagonal block of $G_1$ is zero and its off-diagonal block is
+$B(x_0,0)T(z_0)^T$. A symmetric block matrix whose lower diagonal
+block is zero has rank at least twice the rank of its off-diagonal
+block, hence
+\begin{equation}\label{eq:cl-null-collapse}
+ \rank\bigl(\Xi(x_0)T(z_0)^T\bigr)\le1 .
+\end{equation}
+Suppose $T(z_0)\ne0$. Then $U=\operatorname{Im}T(z_0)^T$ has positive
+even dimension $r$, and by \eqref{eq:cl-null-collapse} $\Xi(x_0)|_U$ has
+rank at most one for every null $x_0$. The entries of
+$\bigwedge^2\Xi(x)|_{\wedge^2U}$ are quadratic and vanish on the
+irreducible quadric $|x|^2=0$, so they are multiples of $|x|^2$;
+evaluation at $x_*$ gives
+$\bigwedge^2\Xi(x)|_{\wedge^2U}=|x|^2\operatorname{incl}_{\wedge^2U}$.
+Differentiating at $x_*$ in a direction $y\perp x_*$ gives
+$\Gamma_yu\wedge v+u\wedge\Gamma_yv=0$ for $u,v\in U$, and the
+components outside $U$ show $\Gamma_yU\subset U$. If $r\ge3$, the
+induced action of $\operatorname{End}(U)$ on $\wedge^2U$ is faithful
+(a third basis vector detects each off-diagonal entry, and diagonal
+entries with $d_i+d_j=0$ for all pairs vanish), so $\Gamma_y|_U=0$,
+contrary to $\Gamma_y^2=-|y|^2I$. Hence $r=2$, and the identity says
+$\tr(\Gamma_y|_U)=0$.
+
+(3) If $T(z_0)\ne0$, choose orthonormal $y_1,\dots,y_4\in W$
+orthogonal to $x_*$ and put $\Gamma_i=\Gamma_{y_i}$. By (1) and (2),
+$\tr\bigl((\Gamma_i|_U)(\Gamma_j|_U)\bigr)=-2\delta_{ij}$, so the four
+restrictions are linearly independent; but they lie in the
+three-dimensional space of traceless endomorphisms of $U$. Hence
+$T(z_0)=0$ for every complex null vector of $\rho$. These span
+$Z_{\mathbb C}$ when $\rho$ is nondegenerate and $\dim Z\ge2$, so
+$T=0$, $K^TB=0$, and rank eight gives the image.
+\end{proof}

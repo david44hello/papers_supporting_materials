@@ -1,0 +1,94 @@
+\subsection{The conjugate five-dimensional images: first reductions}
+\label{sec:m6-preliminary}
+
+We work in Setting~(T) of Appendix~\ref{sec:common-lemmas}, with the
+transpose pencil $B(a)$ at a regular anchor with $\nu=8$ and $G=BB^T$.
+Proposition~\ref{prop:db-positive-model} gives real coordinates
+$a=(x,z)\in W\oplus Z$, $\dim W=6$, $\dim Z=2$, with
+\begin{equation}\label{eq:m6-positive-model}
+ q(x,z)=|x|^2+|z|^2,\qquad h(x,z)=\lambda q(x,z)+\rho(z),
+\end{equation}
+where the definite binary form $\rho$ is a nonzero real multiple of
+$\ell\overline\ell$ for the complex linear form $\ell$ of
+Proposition~\ref{prop:db-single}(2). Over $\mathbb C$ the two null lines
+of $\rho$ give distinct conjugate components $A_+=V(h,\ell)$,
+$A_-=V(h,\overline\ell)$, and $A_+\cup A_-=V(h,q)=V(q,\rho)$ is a reduced
+complete intersection with ideal $(q,\rho)=(h,q)$: $(q,\ell)$ and
+$(q,\overline\ell)$ are prime, and in the factorial ring
+$\mathbb C[a]/(q)$ \cite[Theorem~8.2, p.~26]{Samuel1964} the
+nonassociate primes $\ell,\overline\ell$ satisfy
+$(\ell)\cap(\overline\ell)=(\ell\overline\ell)$. By
+Proposition~\ref{prop:db-single}, Remark~\ref{rem:db-scope} and
+Lemmas~\ref{lem:si-incidence}, \ref{lem:si-saturated-fibres}
+and~\ref{lem:cp-complex-ranks} in type $(\alpha,s)=(5,5)$, each
+component spans its nonreal hyperplane and is a quadric of rank six or
+seven, and the Gram has rank at most two at every point of the union,
+generically two on each component; by Lemma~\ref{lem:cp-complex-ranks} its rank is even
+at every point. On complex vectors $|\cdot|^2$ denotes the
+complex-bilinear extension of the real form. Set
+$\Sigma=A_+\cap A_-=\{z=0,\ |x|^2=0\}$.
+
+\begin{proposition}\label{prop:m6-zero-intersection}
+If $G$ vanishes identically on $\Sigma$, then
+$\operatorname{Im}B(a)=E$ for every nonzero real $a$.
+\end{proposition}
+\begin{proof}
+Lemma~\ref{lem:cl-g} applies with $\dim W=6$: its hypothesis~(i) is our
+assumption, and~(ii) holds because the Gram has rank at most two at
+every point of $V(q,\rho)=A_+\cup A_-$. As $\dim Z=2$ and $\rho$ is
+definite, hence nondegenerate, part~(3) of that lemma gives the claim.
+\end{proof}
+
+\begin{proposition}\label{prop:m6-constant-column}
+Suppose that on $A_+$ one has $G=ub^T+bu^T$, where $u=u_1+iu_2$, with
+$u_1,u_2\in V$, is a fixed nonzero complex vector and $b$ is a
+homogeneous quadratic vector in the component coordinate ring. Then
+$\operatorname{Im}B(a)=E$ for every nonzero real $a$.
+\end{proposition}
+\begin{proof}
+Let $\mathcal F=\Span_{\R}\{u_1,u_2\}$, so
+$\dim\mathcal F\le2$, and let $\mathcal P$ be real orthogonal projection to
+$\mathcal F^\perp$. Then $\mathcal PG\mathcal P$ vanishes on $A_+$, and by reality
+on $A_-$. As the reduced union has degree-two ideal $\Span\{h,q\}$,
+$\mathcal PG\mathcal P=hD_0+qD_1$ with constant real symmetric $D_0,D_1$; it is
+positive semidefinite of rank at most eight at every real point. On
+$q=1$ the Rayleigh range of $h$ is a nontrivial interval
+$[t_0,t_1]$, and every $D_1+tD_0$ with $t\in[t_0,t_1]$ is
+positive semidefinite, so by Lemma~\ref{lem:cl-a} all of them with
+interior $t$ have one image $V_0$, of dimension at most eight. On the
+nonempty real open set of interior Rayleigh values,
+$(\mathcal PB)(\mathcal PB)^T$ has image $V_0$, so the projection of the
+linear pencil $\mathcal PB$ to $V_0^\perp$ vanishes there, hence identically. Thus
+all images of $B$ lie in the fixed real space $\mathcal F+V_0$ of dimension at
+most ten, and Lemma~\ref{lem:m03-ten-space} applies to the reduced
+union. For its component hypothesis, a nonzero real linear form
+vanishing on $A_+$ would vanish on its span $\ker\ell$, hence would be a
+complex multiple of $\ell$ and, being real, also of $\overline\ell$,
+which is impossible as $\ell,\overline\ell$ are independent; likewise for $A_-$.
+\end{proof}
+
+By Lemma~\ref{lem:cl-k}, applied to $A_+$, the rank-two symmetric
+pairing induced by $G$ on its image is hyperbolic over the function
+field of $A_+$.
+
+\begin{proposition}\label{prop:m6-linear-extraction}
+If $\operatorname{Im}B(a)\ne E$ for some nonzero real $a$, then
+$G=pr^T+rp^T$ on $A_+$ with complex homogeneous
+linear columns $p,r$; on $A_-$ the factorization is their conjugate.
+\end{proposition}
+\begin{proof}
+The ring $S_+=\mathbb C[a_1,\ldots,a_8]/(h,\ell)$ is a UFD by
+Klein--Nagata \cite[Theorem~8.2, p.~26]{Samuel1964}, as the restricted
+quadric has rank six or seven (with a polynomial extension if there is a
+radical variable). So the saturated rank-one reflexive modules of the
+two isotropic lines of the generic rank-two pairing are principal over
+the UFD, and Lemma~\ref{lem:cl-c} applies: $G=t(pr^T+rp^T)$ on $A_+$
+with homogeneous $t\in S_+$ and homogeneous columns $p,r$ of nonnegative
+degrees, and $\deg t+\deg p+\deg r=2$. If a column has degree zero,
+absorb $t$ and the other column into the quadratic vector of
+Proposition~\ref{prop:m6-constant-column}; that proposition then gives
+$\operatorname{Im}B(a)=E$ for every nonzero real $a$, contrary to the
+hypothesis. Otherwise both columns are
+linear and $t$ is a nonzero complex constant, which we absorb into one
+column.
+\end{proof}

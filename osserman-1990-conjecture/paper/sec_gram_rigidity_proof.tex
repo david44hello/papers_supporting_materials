@@ -1,0 +1,102 @@
+
+\subsection{Proof of Lemma~\ref{lem:gramrigidity}}\label{sec:rigidity-proof}
+
+\begin{proof}
+This refines \cite[Section~5, Lemmas~5--8, pp.~11--15 of
+arXiv:math/0204258v2]{Nik2005}, whose hypothesis $n>(\nu+1)^2/4$ fails for $n=16$,
+$\nu=7,8$; the remaining pairs are settled by a topological count.
+Diagonalize $\Lambda$ orthogonally, choose an eigenvalue $\lambda$ of
+multiplicity $m$ whose reciprocal is extremal, and set $q=\norm x^2$,
+$Q_\lambda(x)=\lambda q\Lambda^{-1}-\Phi(x)$. For unit $x$ the matrix
+$\Phi(x)^{1/2}\Lambda\Phi(x)^{1/2}$ is symmetric with the spectrum of
+$\Lambda$; write it as $O\Lambda O^T$ with $O$ orthogonal. Then
+$C=O^T\Phi(x)^{1/2}$ satisfies
+$C\Lambda C^T=\Lambda$, $\Phi=C^TC$ and
+$Q_\lambda(x)=C^T(\lambda\Lambda^{-1}-I)C$, so $Q_\lambda(x)$ has kernel
+dimension $m$ for all $x$ and is semidefinite of a fixed sign.
+
+For $u\in\R^\nu$ let $H_\lambda(u)$ be the symmetric $16\times16$ matrix
+with $x^TH_\lambda(u)x=u^TQ_\lambda(x)u$; it is quadratic in $u$ and
+semidefinite, so $L_u:=\{x:Q_\lambda(x)u=0\}=\ker H_\lambda(u)$ is a
+linear subspace, of dimension $d(u)$. Choose independent
+$u_1,\ldots,u_m$ maximizing $\sum_i d(u_i)$ and put
+$S=\Span(u_1,\ldots,u_m)$. For $u\notin S$ and each $i$, the vectors
+$u$ and $u_j$ ($j\ne i$) are independent, so $d(u)\le d(u_i)$. For any
+$m+1$ independent coefficient vectors $v_0,\ldots,v_m$ one has
+$L_{v_0}\cap\cdots\cap L_{v_m}=0$
+(otherwise $\ker Q_\lambda(x)$ would have dimension at least $m+1$ at
+some $x\ne0$), and the subspace intersection inequality
+$0=\dim(L_u\cap L_{u_1}\cap\cdots\cap L_{u_m})\ge d(u)+\sum_id(u_i)-16m$, with
+$d(u)\le d(u_i)$ for each $i$, gives
+$(m+1)d(u)\le d(u)+\sum_id(u_i)\le16m$, that is,
+\begin{equation}\label{eq:unrounded}
+ d(u)\le h:=\left\lfloor\frac{16m}{m+1}\right\rfloor
+ \qquad(u\notin S).
+\end{equation}
+The incidence space $\mathcal I=\{(x,u):x\ne0,\ Q_\lambda(x)u=0\}$ is a
+connected real-analytic rank-$m$ vector bundle over
+$\R^{16}\setminus\{0\}$, of dimension $16+m$, and its open subset
+$\mathcal I_{\rm out}$ where $u\notin S$ has semialgebraic dimension at
+most $\nu+h$. If $\nu+h<16+m$, then $\mathcal I_{\rm out}$ is empty and
+$\ker Q_\lambda(x)=S$ for every $x$. The scalar case $m=\nu$ is
+immediate, and for $\nu\le8$ the only remaining nonscalar pairs are
+\[
+\begin{array}{c|rr}
+(\nu,m)&h&\nu+h\\ \hline
+(7,3)&12&19\\
+(8,2)&10&18\\
+(8,3)&12&20\\
+(8,4)&12&20\\
+(8,5)&13&21
+\end{array}
+\]
+
+Suppose $\mathcal I_{\rm out}\ne\varnothing$ in one of these cases and
+put $\ell=16+m-\nu$. The coefficient strata with $d(u)\le\ell-1$ have
+incidence dimension at most $\nu+\ell-1=15+m$, so the locus with $d(u)\ge\ell$
+contains a relatively open subset of $\mathcal I$. All
+$(17-\ell)$-minors of $H_\lambda(u)$ vanish there; their pullbacks to
+$\mathcal I$ are real analytic, so by connectedness they vanish on
+$\mathcal I$, and every nonempty coefficient fibre has $d(u)\ge\ell$.
+Normalize both variables:
+\[
+ \mathcal E=\{(x,u)\in S^{15}\times S^{\nu-1}:Q_\lambda(x)u=0\},
+ \qquad
+ Z=\{u\in S^{\nu-1}:\det H_\lambda(u)=0\}.
+\]
+The first projection makes $\mathcal E$ an $S^{m-1}$-bundle over
+$S^{15}$, so $\dim\mathcal E=14+m$. The second projection is a proper
+surjection onto the compact real algebraic set $Z$, with fibres the
+unit spheres $S(L_u)$ of $L_u$, of dimension at least $\ell-1$, and at most $h-1$ outside $S$
+by \eqref{eq:unrounded}. As $\mathcal E_{\rm out}$ is nonempty and open,
+\[
+ 15+m-h\ \le\ z:=\dim Z\ \le\ 15+m-\ell=\nu-1 ,
+\]
+which gives
+\[
+\begin{array}{c|rcc}
+(\nu,m)&\ell&\text{possible }z&\text{minimum sphere-fibre dimension}\\ \hline
+(7,3)&12&6&11\\
+(8,2)&10&7&9\\
+(8,3)&11&6\text{ or }7&10\\
+(8,4)&12&7&11\\
+(8,5)&13&7&12
+\end{array}
+\]
+In every row $z<\ell-1$, so the finite-degree Vietoris--Begle theorem
+\cite[Theorem~1.1 (Begle), p.~383]{Kryszewski}, with mod-two
+coefficients, gives $H^z(Z;\mathbb F_2)\cong H^z(\mathcal E;\mathbb F_2)$
+(all spaces are compact semialgebraic and triangulable, so \v Cech and
+singular cohomology agree). The latter group vanishes by the Gysin
+sequence of the $S^{m-1}$-bundle over $S^{15}$: the base groups in
+degrees $z$ and $z-m+1$ vanish in every row. But a nonempty compact
+real algebraic set of dimension $z$ has a nonzero top mod-two homology
+class \cite[Theorem~1.1, p.~22]{BochnakKucharz}, hence
+$H^z(Z;\mathbb F_2)\ne0$, a contradiction.
+
+Hence $\ker Q_\lambda(x)=S$ for all $x\ne0$; at $x_0$ this is the
+$\lambda$-eigenspace of $\Lambda$, so $\Phi(x)u=\lambda q\Lambda^{-1}u=qu$
+for $u\in S$. Symmetry removes the cross blocks, and restricting
+$\Phi,\Lambda$ to the orthogonal complement preserves all hypotheses.
+Induction on $\nu$ proves $\Phi=qI$.
+\end{proof}

@@ -1,0 +1,193 @@
+\subsection{Real pole types and the intrinsic denominator}
+\label{sec:real-pole-types}
+
+We keep the notation of Section~\ref{sec:coherent-transpose}: real
+nonzero Jacobi operators have rank $\nu\in\{7,8\}$ and $k=16-\nu$. The
+first lemma extends the dimension counts of \cite[Lemma~3.8]{Nik2006}
+to both ranks. We use Raki\'c duality \cite[\S\S1--2]{NR2013}; it
+applies to the full kernel after an eigenvalue is shifted to zero, including
+the radial direction: for $a=cX+b$ with $b\perp X$ in the
+$\mu\norm X^2$-eigenspace of the unshifted $\Jac_X$, duality and the curvature symmetries give
+for the unshifted tensor
+$\Jac_aX=-c\mu\norm X^2b+\mu\norm b^2X=\mu(\norm a^2X-\ip aX\,a)$,
+so $\Jac_aX=0$ after subtracting $\mu\Pi(a)$. Exchanging the vectors gives
+the converse, so $a\in\ker\Jac_X$ if and only if $X\in\ker\Jac_a$.
+
+\subsubsection{Generic triples and real pole types}
+
+\begin{lemma}\label{lem:rp-generic-triples}
+There is an open dense set of real orthonormal triples $(X,Y,Z)$ with
+\[
+ \dim\bigl(\operatorname{Im}\Jac_X\cap
+       \operatorname{Im}\Jac_{sY+tZ}\bigr)\le1
+       \qquad((s,t)\ne(0,0)),
+\]
+on which, in addition, the three pairwise Jacobi-image intersections
+are zero and the three Jacobi kernels have zero common intersection.
+\end{lemma}
+\begin{proof}
+Fix an orthonormal pair $(Y,Z)$ and let $w$ run over its unit circle.
+The triples $(w,a,X)$ with $\norm a=\norm X=1$, $a\in\ker\Jac_w$ and
+$X\in\ker\Jac_a$ form a compact smooth iterated sphere bundle (the
+kernel bundles have constant rank) of dimension $1+2(k-1)=2k-1$.
+By Sard's theorem and compactness the regular values of its projection
+to $X\in S^{15}$ form an open dense set (values outside the image are
+regular, with empty fibre). By duality the fibre at $X$ is the set of
+pairs $(w,a)$ with $a\in\ker\Jac_X\cap\ker\Jac_w$, of dimension
+$2k-16=16-2\nu$ when nonempty and regular. For fixed $w$ the unit
+sphere of an intersection of dimension $d>0$ embeds in it, so
+$d-1\le16-2\nu$ and
+$\dim(\operatorname{Im}\Jac_X\cap\operatorname{Im}\Jac_w)=2\nu-16+d\le1$
+(if $d=0$, including an empty fibre, then $\nu=8$, since for $\nu=7$
+the two nine-dimensional kernels meet nontrivially, and this dimension
+is $0$).
+Failure of this bound is a closed condition (a matrix-rank condition at
+some point of a compact circle), so the good set is open, and, by the
+regular-value argument, dense for each fixed $(Y,Z)$, hence on the
+independent-triple domain.
+
+Orthogonalization preserves the bound: by duality,
+$a\in\bigcap_i\ker\Jac_{v_i}$ if and only if
+$\operatorname{span}\{v_i\}\subset\ker\Jac_a$, so common kernels depend
+only on spans; projecting the plane of $Y,Z$ along $X$ to $X^\perp$
+keeps each $\operatorname{span}(X,w)$, so the common kernels, and
+therefore the image-intersection dimensions, agree; the Gram--Schmidt map
+is a surjective submersion onto orthonormal triples and sends the open
+dense good set to an open dense set of orthonormal triples. The generic-pair theorem
+\cite[Section~4, Lemma~2(1)]{Nik2005} gives the three pairwise conditions (an intersection of three open dense
+sets). Finally, triples with a common unit kernel vector form the image
+of a compact bundle with fibre $V_3(\R^k)$ over that vector, of dimension
+$15+3k-6\in\{33,36\}$, less than $\dim V_3(\R^{16})=42$; this closed
+image has measure zero.
+\end{proof}
+
+\begin{lemma}\label{lem:rp-no-real-binary-poles}
+Let $X$ be a regular anchor and $(X,Y,Z)$ a triple as in
+Lemma~\ref{lem:rp-generic-triples} such that $\operatorname{span}(Y,Z)$
+is not contained in the polar hypersurface of $F$. Then $F(sY+tZ)$ has
+no pole at any nonzero real direction.
+\end{lemma}
+\begin{proof}
+With $\Omega=(F-F_0)\Lambda$ as in Section~\ref{sec:coherent-transpose},
+the leading Laurent coefficient $W$ at a real pole is a nonzero real
+skew matrix, of rank at least two, and the leading coefficient of the
+coherent factor $M_XF+K_XP$ is $M_XW\Lambda^{-1}$, with image of that
+rank in $E_X$. Away from the pole the columns of the factor lie in
+$\operatorname{Im}\Jac_{sY+tZ}$, real spaces of constant dimension that
+vary continuously through the pole; rescaling by a power of a local
+parameter and passing to the limit puts the leading coefficient in the
+limiting Jacobi image. Its intersection with $E_X$ then has dimension
+at least two, a contradiction.
+\end{proof}
+
+\begin{proposition}\label{prop:rp-denominator-types}
+At a generic regular real anchor, let $D_X$ be the reduced common
+denominator of $F$ on $X^\perp$. If $\nu=7$, it is constant or a
+single positive semidefinite quadratic, irreducible over $\R$. If
+$\nu=8$, up to nonzero real constants it is one of
+\[
+ 1,\qquad Q,\qquad Q^2,\qquad Q_1Q_2,\qquad f,
+\]
+where the $Q_i$ are distinct real irreducible positive semidefinite
+quadrics of rank at least two and $f$ is real irreducible of degree
+four. A rank-two quadric may split into conjugate linear factors over
+$\mathbb C$, and a real irreducible quartic into two conjugate quadrics.
+\end{proposition}
+\begin{proof}
+The complement of the good set of Lemma~\ref{lem:rp-generic-triples}
+is a closed semialgebraic subset of $V_3(\R^{16})$ of dimension at most
+$41$, with fibre over $X$ in $V_2(X^\perp)$, of dimension $27$; the
+anchors with a $27$-dimensional fibre form a set of dimension at most
+$14$. Outside its closure the good planes are open dense in $X^\perp$;
+we call an anchor \emph{generic} if it lies outside this set and outside
+the proper algebraic set of anchors excluded in the proof of
+Proposition~\ref{prop:rp-intrinsic-denominator}, where specialization of
+the intrinsic denominator could create a common factor. That set is defined
+from the intrinsic denominator alone; the present proof does not use the
+second exclusion, which is made here so that both propositions use one
+notion of genericity. A generic real two-plane of $X^\perp$
+preserves the degree of the homogeneous $D_X$ and its pole orders:
+write all entries over the least common denominator; on each
+irreducible component some numerator is not divisible by its defining
+factor, the common zero locus of these numerators on the component has
+complex codimension at least two, and a generic projective line avoids
+it and meets each reduced component transversally at smooth points
+(likewise for the entries of highest order at a repeated component).
+
+A real homogeneous factor of odd degree vanishes somewhere on every real
+projective line on which it is not identically zero, which would give a
+real pole on a generic line, contrary to
+Lemma~\ref{lem:rp-no-real-binary-poles}; so every irreducible real
+factor has even degree. A real indefinite quadratic has real zeros on an
+open set of two-planes, among which a generic one can be chosen, so it
+is excluded too: an irreducible real quadratic factor is semidefinite,
+of rank at least two, and we take it positive.
+Lemma~\ref{lem:cp-dvr-budget} gives $2\deg D_X\le\nu$, leaving degree
+$0$ or $2$ for $\nu=7$ and $0$, $2$ or $4$ for $\nu=8$, with the listed
+factorizations. A polynomial irreducible over $\R$ stays irreducible
+over $\mathbb C$ or splits into two conjugate factors of equal degree.
+\end{proof}
+
+\subsubsection{A frame-independent polar divisor}
+
+\begin{proposition}\label{prop:rp-intrinsic-denominator}
+On the open set of pairs with nonzero norms and
+$\operatorname{Im}\Jac_X\cap\operatorname{Im}\Jac_Y=0$
+there is a unique rational matrix $T(X,Y)$, regular there, with
+\[
+ \operatorname{Im}T\subset\operatorname{Im}\Jac_Y,\qquad
+ \operatorname{Im}T^T\subset\operatorname{Im}\Jac_X,\qquad
+ T+T^T=2\mathcal B(X,Y).
+\]
+Its reduced common denominator $D(X,Y)$ can be chosen real and
+bihomogeneous of bidegree $(d,d)$, with $d\in\{0,2\}$ for $\nu=7$ and
+$d\in\{0,2,4\}$ for $\nu=8$; it has no nonconstant factor depending on
+one slot only, and $D(Y,X)=D(X,Y)=D(X,Y+aX)$. For a generic anchor its
+fibre is $D_X$ up to a nonzero constant. If $d=2$, one global choice of
+sign makes $D(X,Y)\ge0$ on real pairs, and $D(X,Y)=\langle A_XY,Y\rangle$
+is the sectional form of an algebraic curvature tensor.
+\end{proposition}
+\begin{proof}
+The coherent two-plane factors give $T=M_Y\Lambda M_X^T$. The difference
+of two solutions is skew with image in both Jacobi images, which meet only in $0$, so
+it is zero. Writing the image conditions with the rational spectral
+projections ($T=\pi_YT\pi_X$) gives a uniquely solvable linear system
+over $\R(X,Y)$, so $T$ is rational, and uniqueness gives
+$T(Y,X)=T(X,Y)^T$, $T(tX,sY)=tsT(X,Y)$ and $T(X,Y+aX)=T(X,Y)+a\Jac_X$
+(first from the coherent factor, then as a rational identity), and by
+exchange the other shear.
+
+Take the least common multiple of the reduced denominators of the
+entries of $T$; separate homogeneity gives a bihomogeneous generator,
+and exchange makes the bidegrees equal. Each shear is a polynomial
+automorphism adding only a polynomial matrix to $T$, so it preserves
+the polar divisor with its orders and changes $D$ by a constant factor;
+the part of $D(X,Y+aX)$ of top degree in $Y$ is $D(X,Y)$, so this factor
+is $1$. A one-slot factor would have
+infinitely many distinct irreducible transforms under the other shear,
+which is impossible for the finitely many polar components.
+
+For generic unit real $X$, $M_Y=T(X,Y)M_X\Lambda^{-1}$ and
+$T=M_Y\Lambda M_X^T$ have the same poles, those of $F$ (the lower block
+is polynomial). For each irreducible denominator factor $g$ choose a
+numerator $N$ not divisible by $g$; $V(g,N)$ has codimension at least
+two in the pair space, so outside a proper algebraic set of anchors its
+fibres have codimension at least two and contain no component of the
+specialized denominator. So generic specialization creates no common
+factor, the shear removes the radial coordinate of $Y$, the fibre
+degree is $d$, and Proposition~\ref{prop:rp-denominator-types} gives
+its values.
+
+The elementary shears generate $\operatorname{SL}_2$ on the two slots,
+so $D(Y,-X)=D(X,Y)$, and the even degree gives symmetry. For $d=2$,
+$D(X,aX)=D(X,0)=0$; writing $D(X,Y)=\langle A_XY,Y\rangle$, shear
+invariance gives $A_XX=0$, and \eqref{eq:reconstruct} gives the
+curvature tensor. For generic real $X$ the form $D(X,\cdot)$ is
+semidefinite by Proposition~\ref{prop:rp-denominator-types}, hence for
+all $X$ by continuity. Orient a nonzero fibre positively at $X_0$; for
+$Y$ outside its kernel, $D(Y,X_0)=D(X_0,Y)>0$, so $D(Y,\cdot)$ is
+positive semidefinite, and density and continuity give the global sign.
+\end{proof}
+
+\noindent The intrinsic divisor is used only at generic anchors, where it
+specializes to the polar divisor of $F$.

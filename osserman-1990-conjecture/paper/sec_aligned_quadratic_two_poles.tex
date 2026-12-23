@@ -1,0 +1,246 @@
+\providecommand{\AQisolatedref}{Proposition~\ref{prop:si-isolated-skew}}
+\subsection{Aligned quadratic families and two quadratic poles}
+\label{sec:aq-two-poles}
+
+We work at Jacobi rank eight and, as in the proof of
+Theorem~\ref{thm:conjA} in Section~\ref{sec:assembly}, assume
+throughout this subsection and Appendix~\ref{sec:ps-proper-supports} that
+$R$ is not Clifford. We consider the eleven patterns with a reduced
+eigenvalue of multiplicity seven that Theorems~\ref{thm:A},
+\ref{thm:D} and~\ref{thm:E} leave open, namely $(7,5,3)$, $(7,4,4)$,
+$(7,4,3,1)$, $(7,4,2,2)$, $(7,4,2,1,1)$, $(7,4,1^4)$, $(7,3,3,2)$,
+$(7,3,3,1,1)$, $(7,3,2,2,1)$, $(7,3,2,1^3)$ and $(7,3,1^5)$, where
+$\Lambda$ is not a multiple of the identity. At a
+regular unit anchor $X$, let $E=\operatorname{Im}\Jac_X$,
+$\mathcal K=\ker\Jac_X$, with orthonormal frames $M_X,K_X$; write
+$Y=M_Xv+u\in X^\perp$ with $u\in\mathcal K\cap X^\perp$, and
+$M_Y=M_XF(Y)+K_XP(Y)$, $H=\Lambda^{-1}$. The lower pencil $P$ is linear
+and generically invertible with radial row $-v^T$; the transpose pencil
+$B(a)$, $B(a)^TY=P(Y)a$, is as in Appendix~\ref{sec:common-lemmas}. We
+use the cross matrix $T(X,Y)$ and its reduced denominator
+$D(X,Y)$ of Proposition~\ref{prop:rp-intrinsic-denominator}: $D$ is
+bihomogeneous, shear invariant and has no factor in one slot only, and
+if $D$ is quadratic in each slot, it is a nonnegative
+symmetric biquadratic sectional form $D(X,Y)=\langle A_XY,Y\rangle$
+of an auxiliary curvature family $A$. Branch arguments take place on a
+nonempty real open anchor region as in Lemma~\ref{lem:asm-partition};
+a branch is \emph{sole-quadratic} if its reduced denominator is one real
+quadric $Q$ and \emph{two-quadratic} if it is $Q_1Q_2$. Besides an aligned
+transpose pencil (Section~\ref{sec:coherent-transpose}), we call a
+semidefinite quadric $Q(X,\cdot)$ \emph{aligned} if it vanishes on
+$\ker\Jac_X$, and a quadratic family $A$ \emph{aligned} if
+$\operatorname{Im}A_X\subset E_X$.
+
+\subsubsection{A single quadratic denominator}
+
+The partners $Y$ of a fixed real anchor $X$ with
+$\operatorname{Im}\Jac_X\cap\operatorname{Im}\Jac_Y=0$ (disjoint pairs)
+form a nonempty open set:
+the proof of \cite[Lemma~2(1), p.~7 of arXiv:math/0204258v2]{Nik2005}
+fixes an arbitrary unit $X$ before proving openness and density in $Y$;
+and $T$ is regular near such a pair.
+
+\begin{lemma}\label{lem:aq-affine-anchor}
+Suppose the intrinsic denominator is quadratic in each slot. Fix a regular unit $X$ and put
+$Q(Y)=D(X,Y)$. Suppose $Q$ is unchanged by translations in a real
+subspace $U\subset X^\perp$ and the full coherent factor is affine in
+those directions. Then $A_V=c(V)A_X$ for $V\in\R X+U$, where $c$ is a
+positive definite quadratic form with $c(X)=1$.
+\end{lemma}
+\begin{proof}
+First, no nonzero real $V$ has $D(V,Y)\equiv0$. Otherwise
+nonnegativity in the first slot gives $D(V+tZ,Y)=t^2D(Z,Y)$; with the
+polynomial matrix $\widetilde T=DT$, at a disjoint pair $(V,Y)$ the
+coefficient of $t^2$ in $\widetilde T(V+tZ,Y)$ is $D(Z,Y)T(V,Y)$. An irreducible
+factor $p(Y)$ of a reduced denominator of an entry of $T(V,Y)$
+then divides $D(Z,Y)$ for $Z$ in a Zariski-dense set; reducing $D$
+modulo $p$ over the domain $\R[Y]/(p)$ gives $p\mid D$ in $\R[Z,Y]$, a
+factor in one slot only, excluded by
+Proposition~\ref{prop:rp-intrinsic-denominator}. So $T(V,Y)$
+is polynomial and homogeneous linear in $Y$. Write
+$T(V,Y)=M'_Y\Lambda M_V^T$ with a fixed real factor
+$\Jac_V=M_V\Lambda M_V^T$, as in the proof of
+Proposition~\ref{prop:rp-intrinsic-denominator}. Then
+$M'_Y=T(V,Y)M_V(M_V^TM_V)^{-1}\Lambda^{-1}$ is linear in $Y$, and
+$\Jac_Y=M'_Y\Lambda M'^T_Y$ on a dense set of $Y$, hence for all $Y$;
+$M'_Y$ is injective for real $Y\ne0$ because $\Jac_Y$ has rank eight. So
+Proposition~\ref{prop:gramconditional}(1) makes the tensor Clifford, a
+contradiction.
+
+For $V\in\R X+U$, affineness gives $M_{Y+tV}=M_Y+tC_V(Y)$ with $C_V$
+independent of $t$, invariant under translations in $\R X+U$, and
+rational with poles only on $Q$. The quadratic coefficient gives
+$C_V\Lambda C_V^T=\Jac_V$. For a fixed real factor $M_V^0$ of $\Jac_V$
+write $C_V(Y)=M_V^0R_V(Y)$ with $R_V\Lambda R_V^T=\Lambda$; both $R_V$
+and $R_V^{-1}=\Lambda R_V^T\Lambda^{-1}$ have poles only on $Q$, and
+$R_V(Y+tV)=R_V(Y)$. So $M'_Y=M_YR_V(Y)^{-1}$ satisfies
+$M'_{Y+tV}=M'_Y+tM_V^0$ and $M'_Y\Lambda M'^T_Y=\Jac_Y$, and uniqueness
+in Proposition~\ref{prop:rp-intrinsic-denominator} gives
+$T(V,Y)=M'_Y\Lambda M_V^{0T}$. The factor $M'$ is coherent at
+$V$ with poles only on $Q$, and it has a pole: otherwise $M'_Y$,
+homogeneous of degree one without poles, would be linear in $Y$, a
+global linear factor of $\Jac$ injective at every real $Y\ne0$, and
+Proposition~\ref{prop:gramconditional}(1) would make the tensor Clifford. Its denominator divides the
+nonzero quadratic $D(V,Y)$, so $D(V,Y)=c(V)Q(Y)$; nonnegativity gives
+$c(V)>0$ for $V\ne0$, and evaluation at a $Y_0$ with $Q(Y_0)>0$ shows
+that $c$ is quadratic.
+\end{proof}
+
+\begin{proposition}\label{prop:aq-whole-aligned}
+Suppose the intrinsic denominator is one quadric with a simple pole,
+$D(X,Y)=\langle A_XY,Y\rangle$. Then $A\succeq0$ with
+$\operatorname{Im}A_X=E_X$ cannot hold at every anchor $X$ of a
+nonempty real open region.
+\end{proposition}
+\begin{proof}
+Fix a generic regular unit $X$ in the region, so that $D(X,\cdot)$ is the reduced denominator. Image inclusion
+holds for all $z$ by continuation of the spectral projector identities,
+so Lemma~\ref{lem:dq-common-coefficient} gives $A_z=M_zCM_z^T$ with
+$C>0$ and $Q(Y)=v^TCv$. The inequality
+$\lambda_{\min}(C)\norm{M_z}_F^2\le\tr A_z$ bounds the partner on the
+regular real unit sphere. Write $F(v,u)=n(v,u)/Q(v)$ with $n$
+homogeneous cubic; under $v\mapsto tv$ its terms of bidegrees $(0,3)$
+and $(1,2)$ would give poles of orders two and one, so boundedness
+removes them, and $F$ is affine in all seven $u$ directions.
+
+Lemma~\ref{lem:aq-affine-anchor} gives $A_V=c(V)A_X$ on $\mathcal K$. On the
+regular locus, Cauchy--Binet and the scaled spectrum give
+$e_8(A_z)=\det C\det(M_z^TM_z)=\det C\,\norm z^{16}$, where $e_8$ is the
+sum of principal eight-minors; this polynomial identity holds
+everywhere, and on $\mathcal K$ it gives $c(V)^8=\norm V^{16}$, so, $c$ being
+positive, $c(V)=\norm V^2$. The symmetry
+$\langle A_VY,Y\rangle=\langle A_YV,V\rangle$ of the sectional form yields
+$P(Y)CP(Y)^T=(v^TCv)I$. At $v=0$ positivity of $C$ gives $P=0$, so
+$P=P(v)$, and $P(v)^TP(v)=(v^TCv)C^{-1}$ for $v\ne0$. At $u=0$ the Gram
+determinant identity and positivity give
+\[
+ \norm v^{16}=\det\bigl(F(v)^TF(v)+(v^TCv)C^{-1}\bigr)
+ \ge\frac{(v^TCv)^8}{\det C},
+\]
+so the largest eigenvalue of $C$ is at most their geometric mean,
+$C=\gamma I$, and equality gives $F(v)=0$. Affineness writes
+$F(v,u)=L_u(v)$ with $L$ linear in $u$ and $L_u(tv)=L_u(v)$. At
+$xX+u+tM_Xv$ the upper frame block is $xI+L_u(v)$ and the lower block
+is $tP(v)$; the polynomial limit of $A=\gamma MM^T$ as $t\to0$ gives
+$(xI+L_u(v))(xI+L_u(v))^T=(x^2+\norm u^2)I$, and the transpose product
+is the same. Adding the lower Gram gives the full radial Gram, and
+Proposition~\ref{prop:gramconditional}(2) makes $R$ Clifford, a
+contradiction.
+\end{proof}
+
+\subsubsection{Two quadratic poles and semidefinite families}
+
+\begin{proposition}\label{prop:aq-semidefinite-two}
+Suppose the denominator at rank eight is $Q_1Q_2$, with distinct real
+irreducible semidefinite quadrics. There is no nonzero quadratic
+curvature family $A\succeq0$ with
+$\operatorname{Im}A_z\subset\operatorname{Im}\Jac_z$ for every real
+$z\ne0$.
+\end{proposition}
+\begin{proof}
+Lemma~\ref{lem:dq-common-coefficient} gives $A_z=M_zCM_z^T$ with
+$C\succeq0$ of rank $r\ge1$ and $\Omega HC-CH\Omega$ polynomial, so
+Lemma~\ref{lem:dq-block-normal-form} applies: with $r'=8-r$ and blocks
+$U_1,U_2,U_3,U_4$ of dimensions $r-n_0,n_0,n_0,r'-n_0$,
+$n_0\le\min(r,r')\le4$,
+the polar part has the form \eqref{eq:dq-whole-blocks}. Write $P_2$ for
+the columns of the normalized $P$ on $U_2$; the third block column of
+$P\Omega$ is $P_2\Psi$. This skew block has no pole along a real
+irreducible quadratic. Indeed, if $S_0$ is the constant, possibly
+nonorthogonal, normalizing change of coefficients, then
+$P_2(Y)=P(Y)S_0|_{U_2}$, so $P_2$ is $P$ restricted to the fixed real
+coefficient space $U'=S_0U_2$, of dimension $n_0\le4$. At such a pole the
+leading Laurent coefficient of $\Psi$ is nonzero and skew, hence of
+rank at least two, and $P_2$ annihilates it modulo the quadratic; so $P|_{U'}$
+has corank at least two there, which the proof of \AQisolatedref{}
+excludes: for $n_0\le3$ by the degree count, and for $n_0=4$ because
+$P(Y)U'$ would be one fixed four-space, contrary to
+\eqref{eq:si-fixed-output}. Subtract the polynomial block. The
+remaining polar blocks are $Z$ and the skew block on $U_2+U_4$, of
+dimension $r'$. Diagonalizing $H_0$ splits $Z$ into blocks on its nonzero
+eigenspaces, each definite for the indefinite $H$ and so of dimension
+at most seven; the last block also has dimension at most seven.
+
+These blocks have disjoint supports of total dimension
+$(r-n_0)+r'\le8$, and each product with its column subpencil of $P$ is
+polynomial. \AQisolatedref{} therefore permits at most
+one pole-bearing block, of size six or seven, and both $Q_1,Q_2$ occur
+in it. At each prime, skewness requires at least two positive Smith
+exponents of that generically injective linear subpencil
+(Lemma~\ref{lem:dq-block-degree} with $e=1$), so $Q_1^2Q_2^2$ divides
+every maximal minor, of degree at most seven, while $Q_1^2Q_2^2$ has
+degree eight and some maximal minor is nonzero: a contradiction.
+\end{proof}
+
+\subsubsection{Descent and alignment of the two components}
+
+Work over the field $\R(X)$. Let $\mathcal C$ be a set of geometric
+factors of $D$, that is, irreducible factors over an algebraic closure
+of $\R(X)$, of total $Y$-degree two, that is invariant under the Galois
+group. Their product, normalized so that a chosen nonzero coefficient
+equals $1$, is Galois-invariant and so has coefficients in $\R(X)$;
+clearing denominators and dividing by the content in $\R[X]$ gives, by
+Gauss's lemma, a real polynomial factor $\mathcal Q(X,Y)$ of $D$ of
+$Y$-degree two. Every irreducible factor of the
+bihomogeneous $D$ is bihomogeneous. Under $Y\mapsto Y+tX$ a factor maps
+to a factor of $D$ with the same highest $Y$-degree part; being
+bihomogeneous, the image factor equals that part, so the factor is
+invariant, and likewise in the other slot. The shears generate
+$(X,Y)\mapsto(tX,t^{-1}Y)$, forcing equal degrees, and
+$(X,Y)\mapsto(Y,-X)$, giving symmetry in bidegree $(2,2)$; this extends
+to descended products, factor by factor. At a generic real anchor $\mathcal Q(X,\cdot)$ is a real
+quadratic factor of $D_X$, which is $Q^2$ or $Q_1Q_2$ by
+Proposition~\ref{prop:rp-denominator-types}, so $\mathcal Q(X,\cdot)$ is
+proportional to a semidefinite quadric; semidefiniteness extends to all
+fibres by continuity. If $\mathcal Q(X_0,\cdot)\ge0$ and $\mathcal Q(X_0,Y)>0$, then
+$\mathcal Q(Y,X_0)=\mathcal Q(X_0,Y)>0$ by symmetry, so the semidefinite fibre
+$\mathcal Q(Y,\cdot)$ is nonnegative; such $Y$ are dense. So
+$\mathcal Q$ is the sectional form of a nonnegative curvature family,
+which is aligned if its factors are aligned at generic anchors. As in
+Remark~\ref{rem:asm-galois}, algebraic invariants of geometric factors
+(ranks, degrees, spans) persist under generic specialization.
+
+\begin{proposition}\label{prop:aq-two-structure}
+On a two-quadratic branch, both quadrics are aligned, the
+intrinsic denominator $D$ is irreducible over
+$\R[X,Y]$, and its geometric factors have equal algebraic invariants.
+The case in which both quadrics have rank eight is excluded.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:cp-dvr-budget}, $Q_1^2Q_2^2$ divides $\det P$, and
+both have degree eight, so $\det P=cQ_1^2Q_2^2$. At $v=0$ the
+radial row vanishes, so $Q_1(0,u)Q_2(0,u)=0$ identically. One of the
+two restrictions is identically zero, and semidefiniteness puts that
+real subspace in its radical, so at least one quadric is aligned. If
+exactly one is aligned, the geometric factors vanishing on $\ker\Jac_X$ form
+a rational, Galois-invariant collection of total degree two (a
+rank-two real semidefinite quadric contributes both conjugate linear
+factors or neither, since a complex linear form vanishes on a real
+subspace exactly when its conjugate does), and the descent gives a
+nonzero nonnegative aligned family, contrary to
+Proposition~\ref{prop:aq-semidefinite-two}. So both are aligned.
+
+A proper real factor of $D$ would specialize to a divisor of $Q_1Q_2$
+of degree two (factors in one slot only are excluded), and the same shear and
+sign argument would give an aligned family excluded by
+Proposition~\ref{prop:aq-semidefinite-two}. So $D$ is
+irreducible over $\R[X,Y]$, its primitive fibre is irreducible over
+$\R(X)[Y]$, and its geometric factors form one Galois orbit, whose
+degrees, ranks, support dimensions and incidence invariants are equal;
+by Remark~\ref{rem:asm-galois} these equalities persist at generic
+anchors of the branch. In particular a geometric
+degree list $2,1,1$ is impossible, and so is a geometrically irreducible
+quartic, since absolute irreducibility persists on a nonempty
+Zariski-open set of specializations meeting the branch, where
+$D_X=Q_1Q_2$. This leaves two quadratics or four lines.
+
+Finally, if both aligned quadrics have rank eight, then
+$\det P(v,u)=cQ_1(v)^2Q_2(v)^2\ne0$ for real $v\ne0$. For a fixed
+nonzero real $a$ the map $v\mapsto P(v,0)a$ is an isomorphism of
+eight-spaces; if $P(0,u)a\ne0$, the vector $v\ne0$ with $P(v,0)a=-P(0,u)a$ gives
+$P(v,u)a=0$, contradicting the determinant identity. So $P(0,u)=0$, the
+full transpose image is $E_X$, and on the real open branch
+Lemmas~\ref{rem:m03-scope} and~\ref{lem:m03-closed-kernel} and
+Proposition~\ref{prop:gramconditional}(2) make $R$ Clifford, contrary
+to our assumption.
+\end{proof}

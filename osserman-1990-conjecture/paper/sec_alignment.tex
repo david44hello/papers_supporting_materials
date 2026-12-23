@@ -1,0 +1,84 @@
+\section{From aligned images to a Clifford structure}
+\label{sec:m03-closed-kernels}
+
+Suppose that $\Lambda$ is nonscalar and that the transpose pencil is
+aligned at every anchor of a nonempty open set. The two lemmas of this
+section and Proposition~\ref{prop:gramconditional}(2) then show that $R$
+is Clifford.
+
+Throughout this section $\Jac_x$ is the Jacobi family of a shifted
+Osserman algebraic curvature tensor of rank eight on $V=\R^{16}$,
+$q(x)=\langle x,x\rangle$, polynomial identities are extended complex
+linearly, and the distinct nonzero reduced eigenvalues are
+$\lambda_1q(x),\ldots,\lambda_mq(x)$. For a real anchor $x\ne0$ put
+$E_x=\operatorname{Im}\Jac_x$ and $\mathcal K_x=\ker\Jac_x$. At a regular real
+unit anchor $e$ (written $X$ in the other sections), in orthonormal image and kernel frames $M_e,K_e$, the
+coherent factor at $z=te+Y$, $Y\perp e$, is
+\begin{equation}\label{eq:m03-partner}
+ M_z=\begin{bmatrix}tI+F(Y)\\P(Y)\end{bmatrix},\qquad
+ \Jac_z=M_z\Lambda M_z^T,
+\end{equation}
+with $\Lambda$ invertible constant diagonal, $F$ rational, and $P$ a
+generically invertible linear $8\times8$ matrix.
+
+\begin{lemma}[Closed-kernel criterion]\label{lem:m03-closed-kernel}
+Suppose that, on a nonempty Euclidean-open set of real anchors $x$,
+\begin{equation}\label{eq:m03-ck}
+ \Jac_y z=0\qquad\text{for every }y,z\in\mathcal K_x.
+\end{equation}
+Then $\Jac_x^2=0$ for every complex $x$ with $q(x)=0$, and at every
+regular real anchor $e$ the full coherent-partner Gram matrix is radial:
+$M_{te+Y}^TM_{te+Y}=(t^2+q(Y))I$ as a rational identity.
+\end{lemma}
+
+\begin{proof}
+Over $\mathbb C(Y)$ adjoin $\alpha$ with $\alpha^2=-q(Y)$; as $q(Y)$ has
+rank fifteen it is not a square up to sign there. The lower block
+$P(Y)$ stays invertible, so $M_{\alpha e+Y}$ is injective and its
+transpose surjective, and, $\Lambda$ being invertible,
+$\Jac_{\alpha e+Y}=M_{\alpha e+Y}\Lambda M_{\alpha e+Y}^T$ has rank eight. Hence the complex null quadric
+contains a dense set of rank-eight Jacobi operators.
+
+Every nine-minor of $\Jac_x$ vanishes identically. On the rank-eight
+locus choose a rational kernel basis using a nonzero eight-minor;
+substituting linear combinations of it for $y,z$ in \eqref{eq:m03-ck}
+gives finitely many rational identities in $x$, which vanish on a
+nonempty real open set and hence identically. These minor charts cover
+the generic null locus, so \eqref{eq:m03-ck} holds at its generic
+complex points.
+
+Fix such a null point $x$ and set $\mathcal K=\ker\Jac_x$, so
+$\dim\mathcal K=8$ and
+$\Jac_x$ is nilpotent by the Osserman characteristic polynomial. If
+$q|_{\mathcal K}\ne0$, choose $y\in\mathcal K$ with $q(y)\ne0$. Then \eqref{eq:m03-ck},
+continued above, gives $\Jac_y\mathcal K=0$, and
+$\Jac_y\prod_{j=1}^m(\Jac_y-\lambda_jq(y)I)=0$ holds over $\mathbb C$
+by continuation; its roots are distinct because $q(y)\ne0$, so $\Jac_y$
+is diagonalizable; its characteristic polynomial gives rank eight,
+whence $\mathcal K=\ker\Jac_y$. The kernel of a self-adjoint diagonalizable
+operator on a nondegenerate bilinear space is nondegenerate, so $\mathcal K$ is
+nondegenerate, and self-adjointness of $\Jac_x$ gives
+$\operatorname{Im}\Jac_x=\mathcal K^\perp$ with $\Jac_x$ invertible on
+$\mathcal K^\perp$, contradicting nilpotency. Therefore $q|_{\mathcal K}=0$; by
+polarization $\mathcal K$ is totally isotropic, and $\dim\mathcal K=8$ gives
+$\mathcal K=\mathcal K^\perp$, so $\operatorname{Im}\Jac_x=\mathcal K^\perp=\ker\Jac_x$ and
+$\Jac_x^2=0$. The null quadric is irreducible, so this extends to all
+its points, including those of smaller Jacobi rank.
+
+Put $\Phi(z)=M_z^TM_z$. At $z=\alpha e+Y$,
+$0=\Jac_z^2=M_z\Lambda\Phi(z)\Lambda M_z^T$ gives $\Phi(z)=0$ by left and
+right inverses. With $\Phi(te+Y)=t^2I+tS(Y)+\Phi(Y)$ this reads
+$\alpha S(Y)+\Phi(Y)-q(Y)I=0$, and independence of $1,\alpha$ over
+$\mathbb C(Y)$ gives $S=0$ and $\Phi(Y)=q(Y)I$.
+\end{proof}
+
+\begin{lemma}\label{rem:m03-scope}
+Let $e$ be a real anchor with transpose pencil $B(a)g=N_ga$ as in
+\eqref{eq:cp-N}. If $\operatorname{Im}B(a)\subset E_e$ for every real
+$a$, then \eqref{eq:m03-ck} holds at $e$.
+\end{lemma}
+\begin{proof}
+By \eqref{eq:cp-kernel-factor}, $\Jac_{K_eg}=N_g\Lambda N_g^T$, and
+$\operatorname{Im}N_g\subset E_e$ by hypothesis, so $\Jac_{K_eg}$ annihilates
+$E_e^\perp=\mathcal K_e$ for every $g$.
+\end{proof}

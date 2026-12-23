@@ -1,0 +1,67 @@
+\subsection{A fixed ten-dimensional image}\label{sec:ten-space}
+
+Let $\nu=8$. As in Section~\ref{sec:m03-closed-kernels}, $M_e$ and $K_e$ are
+orthonormal frames of $E_e=\operatorname{Im}\Jac_e$ and $\ker\Jac_e$ at
+a regular real unit anchor $e$; the unit vector $g_e$ satisfies
+$K_eg_e=e$.
+
+\begin{lemma}[Fixed ten-dimensional image]\label{lem:m03-ten-space}
+At a regular real anchor $e$, let $B(a)$ be the transpose pencil and
+$G(a)=B(a)B(a)^T$, positive semidefinite of rank eight for real
+$a\ne0$. Suppose that all images of $B(a)$ lie in a fixed real
+subspace $T$ with $\dim T\le10$, that a possibly reducible projective
+variety $A\subset\mathbb P^7_{\mathbb C}$ is
+a reduced complete intersection $A=V(h,q_0)$
+of independent real quadrics with $q_0$ positive definite, that $G$ has
+generic rank two on each component of $A$, and that no nonzero real
+linear form vanishes on any component. Then $\operatorname{Im}B(a)=E_e$
+for every real $a\ne0$.
+\end{lemma}
+
+\begin{proof}
+The radial column $B(a)g_e=-M_ea$ gives $E_e\subset T$, so the lower
+projection $\Gamma(a)=K_e^TB(a)$ is skew with image in a fixed real
+space $\mathcal W$, $\dim\mathcal W\le2$. If $\dim\mathcal W\le1$, then
+skewness gives $\Gamma=0$, and rank eight gives the claim. Otherwise
+$\Gamma(a)=\ell(a)J$ for a fixed rank-two skew $J$ and a real linear
+form $\ell$; if $\ell=0$, rank eight gives the claim as before, so let
+$\ell\ne0$. On $E_e\oplus\mathcal W$,
+\[
+ G(a)=\begin{bmatrix}
+ A_0(a)&\ell(a)\Theta(a)\\
+ \ell(a)\Theta(a)^T&\ell(a)^2D
+ \end{bmatrix}
+\]
+with $D$ constant positive definite of size two and $\Theta$ linear (the
+degrees follow from the linearity of $B$ and $\Gamma=\ell J$). By
+the component hypothesis $\ell\ne0$ generically on each component of
+$A$, where the lower block has rank two; rank two of $G$ makes the
+Schur complement $\Psi=A_0-\Theta D^{-1}\Theta^T$ vanish there. The
+degree-two ideal of the reduced complete intersection is spanned by
+$h,q_0$, so $\Psi=h\Psi_0+q_0\Psi_1$ with constant real symmetric
+$\Psi_0,\Psi_1$.
+
+At real points with $\ell\ne0$ the Schur complement is positive
+semidefinite of rank six; by continuity $\Psi\succeq0$ of rank at most
+six everywhere. At real nonzero points of $\ker\ell$ the image of $B$
+lies in $E_e$, so $A_0$ is positive definite and, as
+$\Theta D^{-1}\Theta^T$ has rank at most two, $\Psi$ has rank at least
+six. Thus $\Psi$ has rank six at every real $a\ne0$. Normalize
+$q_0=1$: the range of $h$ is a nontrivial closed interval, on which
+$t\Psi_0+\Psi_1\succeq0$ has rank six, so by Lemma~\ref{lem:cl-a} all
+$\Psi(a)$ have one image $\mathcal F\subset E_e$ of dimension six.
+
+On the seven-dimensional real space $\ker\ell$, compressing
+$A_0=\Psi+\Theta D^{-1}\Theta^T$ to the two-dimensional space
+$\mathcal F^\perp\cap E_e$ gives $\Theta_2(a)D^{-1}\Theta_2(a)^T$,
+positive definite for every nonzero $a\in\ker\ell$. So the real
+$2\times2$ matrix $\Theta_2(a)$ is invertible there; but $\Theta_2$ is
+linear from a seven-dimensional space to a four-dimensional matrix space
+and has a nonzero kernel. So $\dim\mathcal W=2$ is impossible; hence
+$\Gamma=0$, and rank eight proves the
+claim.
+\end{proof}
+
+The lemma is applied in Proposition~\ref{prop:m6-constant-column}, with
+$A$ the union of the two conjugate residue images of
+Appendix~\ref{sec:m6-preliminary}.

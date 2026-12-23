@@ -1,0 +1,348 @@
+\subsection{Quadratic poles with proper coefficient support}
+\label{sec:ps-proper-supports}
+
+Retain the notation of Appendix~\ref{sec:aq-two-poles}, including
+sole-quadratic and two-quadratic branches. For a simple real
+irreducible quadratic pole $Q$, let $U\subset\R^8$ be the real
+support (Appendix~\ref{sec:si-support-incidence}) of its skew residue,
+$d=\dim U$. The residue has rank two: it is skew, so its rank is even;
+$Q$ raised to that rank divides $\det P$, of degree eight
+(Lemma~\ref{lem:cp-dvr-budget}), so the rank is at most four; and rank
+four is excluded by Proposition~\ref{prop:sr4-exclusion}. For each
+geometric pole component let $A$ now denote the closed projective
+residue image,
+$\alpha=\dim A$, $s(a)=\rank B(a)$, and $G(a)=B(a)B(a)^T$.
+Lemmas~\ref{lem:si-incidence} and~\ref{lem:cp-complex-ranks} give
+\[
+ 4\le s(a)\le\alpha\le5\quad(a\in A),\qquad
+ A\subset V(a^THa),\qquad \rank G(a)=2s(a)-8,
+\]
+and $A$ has no real points. Supports $d\le5$ are excluded by
+Lemma~\ref{lem:si-small-support}; this subsection treats $d=6,7$,
+including rank-two real quadrics that split over $\mathbb C$.
+
+\subsubsection{Six-dimensional support}
+
+\begin{proposition}\label{prop:ps-six-structure}
+If $d=6$, then $H|_U$ is definite, and with $h=\pm H|_U$ chosen
+positive definite one has $G(a)=h(a)D$ on $U$ with $D\succeq0$ of rank eight and image $E$.
+The pole quadric $Q$ is proportional to $Y^TDY$, has rank eight and has
+kernel $\mathcal K\cap X^\perp$. Two distinct quadratic poles cannot both have support
+dimension six.
+\end{proposition}
+\begin{proof}
+$H|_U\ne0$, since a nondegenerate eight-form has no totally isotropic
+six-space, so its projective null locus in $\mathbb P(U_{\mathbb C})$
+has dimension four and each residue image fills a component. If the
+restricted rank is at least three this quadric is irreducible, and an
+indefinite or degenerate real restriction would give a real point; at
+ranks one or two every hyperplane component contains the nonzero real
+radical, contrary to the absence of real points in either case. So
+$H|_U$ is definite of rank six. The image is its whole null quadric,
+$\alpha=s=4$, so $G=0$ there, and, each entry vanishing on the
+irreducible quadric $h=0$, quadratic divisibility gives $G=hD$; evaluation at a real
+$a\ne0$ makes $D$ positive semidefinite of rank eight. All $B(a)$,
+$a\in U\setminus0$, have the image $\operatorname{Im}D$, which is $E$
+by Lemma~\ref{lem:cl-b}(1).
+
+Contraction and polarization give $(P(Y)|_U)^T(P(Y)|_U)=(Y^TDY)H_0$
+with $H_0>0$ representing $h$. Modulo $Q$ the restricted pencil has
+corank at least two, so its Gram determinant vanishes and
+$Q\mid(Y^TDY)^6$; equal degrees make $Q$ proportional to $Y^TDY$, and
+$\operatorname{Im}D=E$ gives its rank and kernel. For two six-spaces,
+evaluating $G=h_iD_i$ at a real nonzero vector of their intersection
+(two six-spaces in $\R^8$ meet in dimension at least four) makes $D_1,D_2$, and so the two quadrics, proportional; proportional quadrics define
+the same pole.
+\end{proof}
+
+\begin{proposition}\label{prop:ps-six-exclusion}
+No sole-quadratic or two-quadratic branch has a component of
+support dimension six.
+\end{proposition}
+\begin{proof}
+For a sole quadratic, Proposition~\ref{prop:ps-six-structure} gives
+an aligned auxiliary family of rank eight on the branch, excluded by
+Proposition~\ref{prop:aq-whole-aligned}. For two quadrics there is at
+most one six-support component; it has rank eight, so it is
+geometrically irreducible. Its support dimension is intrinsic (multiply
+the frame-free cross matrix by the pole factor, reduce at its generic
+point and take the constant span of the image, which equals the
+coefficient support dimension in any eigenframe), so the Galois
+automorphisms permuting the geometric factors over $\R(X)$
+(Remark~\ref{rem:asm-galois}) preserve it and the degree. A nontrivial
+conjugate of this factor would be the other quadric, also of support
+six, which is impossible; so the factor descends over $\R(X)$, and
+primitive descent and the shear argument of
+Appendix~\ref{sec:aq-two-poles} give a nonzero nonnegative aligned
+family, excluded by Proposition~\ref{prop:aq-semidefinite-two}.
+\end{proof}
+
+\subsubsection{Seven-dimensional support with transpose rank four}
+
+\begin{lemma}\label{lem:ps-seven-rank-four}
+Suppose $d=7$ and the generic transpose rank on the residue image
+components is four. Then the quadratic entries of $G|_U$ span at most
+two scalar forms, $\operatorname{Im}B(a)=E$ for every real nonzero
+$a\in U$, and $Q$ has rank eight and kernel $\mathcal K\cap X^\perp$.
+\end{lemma}
+\begin{proof}
+Put $h=H|_U$, of rank at least six; $G=0$ on the residue image. If $Q$
+is geometrically irreducible, its image is real, irreducible and spans
+$\mathbb P(U_{\mathbb C})=\mathbb P^6$. If $\alpha=5$ it is the whole
+$h$-quadric and every entry of $G$ is a multiple of $h$. If $\alpha=4$,
+its degree is at least three \cite[p.~1, $(*)$]{EGHP2004}
+and even, since a generic real complementary plane meets it in
+conjugate pairs; an entry $f$ of $G$ independent of $h$ puts it in the
+degree-four complete intersection $(h,f)$, so its degree is four and it
+exhausts that intersection with its scheme structure (unmixed, generically reduced), so all entries lie
+in $\Span\{h,f\}$. If $Q$ has rank two and both components have the
+same image, that image is real-defined and spans $\mathbb P(U_{\mathbb
+C})$, as before. Otherwise let $d_1$ be the complex span dimension of
+one of the two conjugate images. $d_1\le5$ is impossible: by dimension
+the image would be linear, and its intersection with its conjugate would
+contain real vectors, that is, real points. If $d_1=6$, the image is the
+whole irreducible quadric in its hyperplane, the conjugate hyperplanes
+are distinct, and their union is the reduced complete intersection
+$(h,\ell\bar\ell)$, so all entries lie in $\Span\{h,\ell\bar\ell\}$. If
+$d_1=7$, dimension five gives the whole $h$-quadric; in dimension four a
+real image gives $\Span\{h,f\}$ by the parity argument above, while two
+distinct nondegenerate conjugate images have total degree at least six,
+too much for $V(h,f)$, so then no entry is independent of $h$. In all
+cases the entries
+span at most two forms.
+
+By Lemma~\ref{lem:scalar-span-fixed-image} (two forms, $n=7$) all
+$G(a)$, $a\in U\setminus0$, have one image, which is $E$ by
+Lemma~\ref{lem:cl-b}(1). So $P(Y)|_U$ depends only on $v$ and is
+injective for real $v\ne0$: $B(a)^TM_Xv=P(v)a\ne0$. Every maximal
+seven-minor is divisible by $Q$ and some is nonzero, and it depends
+only on $v$, so $Q$ does too; a nonzero real vector in a smaller-rank
+semidefinite $Q(v)$ would contradict injectivity. Hence $\rank Q=8$
+with kernel $\mathcal K\cap X^\perp$; in particular $Q$ does not have rank two.
+\end{proof}
+
+\begin{lemma}\label{lem:ps-seven-scalar}
+In the preceding situation $G|_U=h_0D_0$ for a positive definite
+quadratic $h_0$ and a fixed rank-eight $D_0\succeq0$, and
+$(P|_U)^T(P|_U)=QH_1$ after a constant rescaling, with $H_1$
+nondegenerate. Such a component cannot coexist with a distinct quadratic
+pole.
+\end{lemma}
+\begin{proof}
+Identify $E$ with the coefficient space $\R^8$ through the orthonormal
+frame $M_X$, and put $B_E(a)=M_X^TB(a)$ and $G_E(a)=B_E(a)B_E(a)^T$; for
+$a\in U$ the image of $B(a)$ is $E$ (proof of
+Lemma~\ref{lem:ps-seven-rank-four}), so $G(a)=M_XG_E(a)M_X^T$. The square matrix $B_E(a)$ is
+invertible at real nonzero $a\in U$ and $B_E(a)g_X=-a$ with
+$\norm{g_X}=1$, so $a^TG_E(a)^{-1}a=1$. If the scalar span is
+two-dimensional, the pencil $G_E$ contains the positive definite
+$G_E(a_0)$, and simultaneous congruence gives
+$G_E(a)=S\operatorname{diag}(f_j(a)I_{b_j})S^T$, $\sum b_j=8$, with
+pairwise nonproportional forms $f_j$ of the span, each positive
+definite on the seven-space, hence irreducible and pairwise
+nonassociate. The inverse identity reads
+$\sum_jn_j(a)/f_j(a)=1$ with $n_j=\norm{\operatorname{pr}_jS^{-1}a}^2$;
+clearing denominators and reducing modulo $f_j$ gives $f_j\mid n_j$. A
+nonzero $n_j$ has rank seven but a sum-of-squares presentation of rank
+at most $b_j$, and some $n_j\ne0$, so the blocks have sizes seven and
+one, and $(\det B_E)^2=(\det S)^2f_1^7f_2$, for the forms $f_1,f_2$ of the
+blocks of sizes seven and one, has odd valuation, a
+contradiction. So the span is one form, contraction gives
+$(P|_U)^T(P|_U)=(Y^TD_0Y)H_1$, and its determinant modulo $Q$ makes $Q$
+proportional to $Y^TD_0Y$. Modulo $Q$ the image of the eight-by-seven
+$P|_U$ is totally isotropic in the standard eight-space, of dimension at
+most four; with the last column, $\rank P\le5$ there, so $Q^3\mid\det P$.
+A distinct quadratic pole $Q'$ needs $(Q')^2\mid\det P$
+(Lemma~\ref{lem:cp-dvr-budget}), and $Q^3(Q')^2$ has degree ten
+$>\deg\det P=8$.
+\end{proof}
+
+\begin{proposition}\label{prop:ps-two-seven}
+A two-quadratic branch has no component of support dimension seven.
+\end{proposition}
+\begin{proof}
+Write $\det P=cQ_1^2Q_2^2$. The Smith exponents at either prime are
+$(1,1,0^6)$, so every seven-minor is divisible by both and
+$P^\sharp=\operatorname{adj}P/(cQ_1Q_2)$ is cubic with
+$P^\sharp P=PP^\sharp=Q_1Q_2I$. If the first residue lies in $U=\ker f$,
+then $fP^\sharp=Q_1\ell(Y)^T$ with $\ell$ linear, since the image of
+$P^\sharp$ modulo $Q_1$ is the residue kernel plane; multiplying by $P$
+gives $P(Y)^T\ell(Y)=Q_2(Y)f^T$. Let $\Theta:Y\mapsto\ell(Y)$ and, for
+real nonzero $a\in U$, $P_aY=P(Y)a$. By the last identity, as $fa=0$,
+$P_a^T\Theta$ is skew, and
+surjectivity of $P_a$ gives it kernel $\ker\Theta$ and even rank
+$m=\rank\Theta$, with the same image for every such $a$. For nonzero
+real $g\in\operatorname{Im}\Theta$ the vectors $N_ga$, $a\in U$, lie in
+that image, and $N_g$ is injective, so $m\ge7$, hence $m=8$ and $\Theta$
+is surjective. Over $\mathbb C$, $\rank(P_a^T\Theta)=s(a)$ is then even
+for every $a\in U_{\mathbb C}$, so, as $4\le s\le5$
+(Lemma~\ref{lem:si-incidence}), $s=4$ on each residue image, and
+Lemma~\ref{lem:ps-seven-scalar} gives the degree contradiction. This
+covers conjugate geometric factors of a rank-two quadric as well.
+\end{proof}
+
+\subsubsection{Seven-dimensional support with transpose rank five}
+
+Here $\alpha=s=5$. As $U$ is a hyperplane, $H|_U$ has rank at least six
+and its null quadric in $\mathbb P^6$ is irreducible and filled by the
+residue image; absence of real points makes $H|_U$ definite of rank
+seven. Reversing the curvature sign if necessary, $h=H|_U>0$ and $H$
+has signature $(7,1)$.
+
+\begin{lemma}\label{lem:ps-seven-normal-form}
+In this rank-five case, either $\operatorname{Im}B(a)=E$ for all real
+$a\in U\setminus0$, or
+\begin{equation}\label{eq:ps-seven-balanced}
+ G=hD+uu^T-vv^T
+\end{equation}
+on $U$, with $D$ constant symmetric and $u,v$ real linear columns.
+\end{lemma}
+\begin{proof}
+The cone ring $S=\mathbb C[U]/(h)$ is factorial by the Klein--Nagata
+theorem \cite[Theorem~8.2, p.~26]{Samuel1964}, $h$ being nondegenerate
+in seven variables. By Lemma~\ref{lem:cl-k} the induced pairing of $G$
+is hyperbolic over the real function field, and the saturated
+isotropic line modules are rank-one reflexive, hence principal. So
+Lemma~\ref{lem:cl-c} applies over $\R[U]/(h)$; lifting its columns to
+real polynomials gives \eqref{eq:ps-seven-balanced} or
+$G=hD+cb^T+bc^T$ with $c\ne0$ constant and $b$ quadratic. In the second
+case, compression to $c^\perp$ is $hD_0$, and positivity puts the cross
+block in $\operatorname{Im}D_0$, so all images lie in a fixed space of
+dimension at most nine and Lemma~\ref{lem:cl-b}(2) gives the first
+alternative.
+\end{proof}
+
+\begin{lemma}\label{lem:ps-seven-balanced-rank}
+If the first alternative of Lemma~\ref{lem:ps-seven-normal-form}
+fails, then $D\succeq0$ in \eqref{eq:ps-seven-balanced} has
+rank exactly eight. A constant hyperbolic change of the two columns
+gives
+\begin{equation}\label{eq:ps-seven-reduced}
+ G=hD-ww^T+zz^T,\qquad
+ w\in \mathcal F:=\operatorname{Im}D,\qquad w^TD^+w=h,
+\end{equation}
+where the projection of $z$ to $\mathcal F^\perp$ has rank at least two.
+\end{lemma}
+\begin{proof}
+For a fixed real vector $b\in V$ choose nonzero $a\in U$ with
+$b^Tu(a)=b^Tv(a)=0$; positivity gives $b^TDb\ge0$. Put $r=\rank D$ and
+$G_+=hD+uu^T$. Positivity of $G=G_+-vv^T$ gives
+$v\in\operatorname{Im}G_+$, and rank eight gives $\rank G_+\in\{8,9\}$,
+so $7\le r\le9$. If $r=9$, $u,v$ lie in $\mathcal F$ and
+Lemma~\ref{lem:cl-b}(2) aligns the image.
+
+Suppose $r=7$. The quotient map $\bar u:U\to V/\mathcal F$ is injective and
+$\operatorname{Im}B(a)=\mathcal F+\R u(a)$ for real $a\ne0$, a space containing
+the radial vector $M_Xa$. Two pointwise proportional linear maps, one of
+rank at least two, have constant ratio (compare two independent images
+and their sum), so $\overline{M_Xa}=c\,\bar u(a)$ for a constant $c$. If
+$c=0$, then $\mathcal F=M_XU\subset E$, each lower image has dimension at most
+one and, being skew, it is zero; then the injective $\bar u(U)$ would lie in
+the one-dimensional $E/\mathcal F$, which is impossible. If $c\ne0$, the lower
+skew pencil has one fixed image $K_X^T\mathcal F$ at all nonzero real
+coefficients, of even rank $0,2,4$ or $6$. Ranks two and four are impossible, as their
+skew-operator spaces have dimensions one and six, less than seven; rank
+six would give a cubic Pfaffian, an odd function, nowhere zero on the
+connected real unit sphere, which is impossible; rank zero puts
+$\mathcal F\subset E$, contradicting
+the rank of the quotient radial map. So $r\ne7$.
+
+Thus $r=8$. If $\rank\bar u\le1$, all images lie in a fixed nine-space
+and Lemma~\ref{lem:cl-b}(2) aligns them. Otherwise positivity gives
+$\bar v=c\bar u$ with a constant $c$, so $v=cu+w_0$ with $w_0\in \mathcal F$, and where $\bar u\ne0$
+the rank drop from nine to eight reads $c^2+h^{-1}w_0^TD^+w_0=1$:
+write $G_+=M_+M_+^T$ with $M_+=[\sqrt h\,S,\ u]$, where $SS^T=D$ and $S$
+maps $\R^8$ isomorphically onto $\mathcal F$; $M_+$ is injective since
+$u\notin\mathcal F$, $v=M_+\xi$ with $\xi=(S^{-1}w_0/\sqrt h,\ c)$, and
+$G_+-vv^T=M_+(I-\xi\xi^T)M_+^T$ has rank eight exactly when
+$\norm\xi^2=1$. Multiplied by $h$, this is a polynomial identity valid
+everywhere. As $h>0$ on $U\setminus0$ and
+$D^+\succeq0$ on $\mathcal F$, $c^2\le1$. If $|c|=1$, then $w_0=0$ and the image
+is fixed and aligned. Otherwise put $\delta=1-c^2>0$,
+$w=w_0/\sqrt\delta$, $z=\sqrt\delta\,u-cw$; expanding gives
+\eqref{eq:ps-seven-reduced}, and the quotient column keeps rank at
+least two.
+\end{proof}
+
+\begin{proposition}\label{prop:ps-seven-spectral}
+If the first alternative of Lemma~\ref{lem:ps-seven-normal-form}
+fails on a branch with $d=7$ and generic transpose rank five, then
+there is a positive Jacobi eigenvalue of multiplicity at least five.
+\end{proposition}
+\begin{proof}
+Project $B$ to $\mathcal F^\perp$ in \eqref{eq:ps-seven-reduced}, writing the
+projection as $B_\perp$ and that of $z$ as $b$; then
+$B_\perp B_\perp^T=bb^T$. Every row
+of $B_\perp$ has squared norm $b_i^2$, so it vanishes on the real hyperplane
+$b_i=0$ and is $b_ie_i^T$ for a constant unit vector $e_i$; the
+cross-row identities give $e_i^Te_j=1$, so all $e_i$ equal one unit
+vector $e$ and $B_\perp=be^T$. The mixed block gives
+$B(a)e=z(a)$. In orthonormal input coordinates beginning with $e$,
+$B=[z,B_0]$ with $B_0$ valued in $\mathcal F$ and $B_0B_0^T=hD-ww^T$. Choose
+$S:\R^8\to \mathcal F$ with $SS^T=D$, put $\Xi_0=S^{-1}B_0$ and
+$\eta_0=S^{-1}w$; then $\norm{\eta_0}^2=w^TD^+w=h$ by
+\eqref{eq:ps-seven-reduced}, and the seven nonzero eigenvalues of
+$\Xi_0\Xi_0^T=hI-\eta_0\eta_0^T$ are $h$, so $\Xi_0^T\Xi_0=hI_7$.
+
+For $g\in e^\perp$, using $B(a)g=N_ga$ and an $h$-orthonormal basis of
+$U$, the eight-by-seven matrix $\Xi(g)$, linear in the seven variables
+$g$, satisfies $\Xi(g)^T\Xi(g)=q(g)I_7$ with $q(g)=\norm g^2$. At the
+prime $(q)$ its image is isotropic in the standard eight-space, of
+dimension at most four, so each maximal seven-minor is divisible by
+$q^3$; the signed cofactor vector is $q^3\eta(g)$ with $\eta$ linear,
+Cauchy--Binet gives $\norm\eta^2=q$, and the normal-vector identity gives
+$\Xi(g)\Xi(g)^T=q(g)I_8-\eta(g)\eta(g)^T$.
+
+Complete the $h$-orthonormal basis of $U$ by its $H$-orthogonal
+negative unit vector; in these coefficient coordinates
+$H=\Lambda=\operatorname{diag}(I_7,-1)$, the reciprocal congruence on
+the factors leaving the Jacobi family unchanged. With $n(g)$ the last
+column of $N_g$ in this basis and $p(g)=S\eta(g)$,
+\begin{equation}\label{eq:ps-two-negative-squares}
+ \Jac_{K_Xg}=q(g)D-p(g)p(g)^T-n(g)n(g)^T,
+ \qquad p(g)^TD^+p(g)=q(g).
+\end{equation}
+In $\operatorname{Frac}(\R[g]/(q))$ the left side is nilpotent, and the
+determinant identity makes the symmetric $2\times2$ matrix
+$[p,n]^T[p,n]$ nilpotent, of the form
+$\left[\begin{smallmatrix}a&b\\b&-a\end{smallmatrix}\right]$ with
+$a^2+b^2=0$. The rank-seven quadric is geometrically integral over $\R$,
+so its function field has no square root of $-1$; hence
+$[p,n]^T[p,n]=0$ there, and quadratic divisibility gives $p^Tp=\beta q$
+with $\beta>0$.
+
+The image $W_0=\operatorname{Im}p$ is a seven-space in $\mathcal F$, and the two
+norm identities in \eqref{eq:ps-two-negative-squares} give
+$D^+|_{W_0}=\beta^{-1}I$ as a quadratic compression. A symmetric matrix with
+scalar compression on a hyperplane has that eigenvalue on the
+intersection of the hyperplane with the orthogonal complement of its
+cross-block vector, so $D$ has eigenvalue $\beta$ on a space
+$L_\beta$ of dimension at least six. If this dimension is at least
+seven, subtracting the two rank-one terms leaves multiplicity at least
+five. If it is six, choose nonzero $g$ in the kernel of
+$g\mapsto\operatorname{pr}_{L_\beta}p(g)$, from seven variables to
+six; the vectors of $L_\beta$ orthogonal to $n(g)$ give a
+$\beta q(g)$-eigenspace of dimension at least five. Constancy of the
+real Osserman spectrum proves the claim.
+\end{proof}
+
+\begin{proposition}\label{prop:ps-seven-sole}
+No sole-quadratic branch whose simple pole has a rank-two residue has
+support dimension seven.
+\end{proposition}
+\begin{proof}
+For generic transpose rank four, Lemma~\ref{lem:ps-seven-rank-four}
+makes the pencil aligned on $U$ and the pole of rank eight, which
+Proposition~\ref{prop:aq-whole-aligned} excludes. For rank five,
+Lemma~\ref{lem:ps-seven-normal-form} gives either the same alignment,
+whose pole has rank eight by the maximal-minor argument of
+Lemma~\ref{lem:ps-seven-rank-four} (which uses alignment only), or the
+form \eqref{eq:ps-seven-reduced}, with signature $(7,1)$, where
+Proposition~\ref{prop:ps-seven-spectral} forces a positive eigenvalue
+of multiplicity at least five. Among the eleven patterns listed at the
+start of Appendix~\ref{sec:aq-two-poles}, only $(7,5,3)$ gives $\Lambda$
+an eigenvalue of multiplicity five, and then $\Lambda$ has no simple
+eigenvalue, so $H=\Lambda^{-1}$ cannot have signature $(7,1)$ up to
+sign; in every other pattern each eigenvalue of $\Lambda$ has
+multiplicity at most four: a contradiction in every case.
+\end{proof}

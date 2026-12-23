@@ -1,0 +1,127 @@
+\subsection{Gluing the conjugate residue components}
+\label{sec:conjugate-gluing}
+
+We keep Setting~(T) of Appendix~\ref{sec:common-lemmas} and the notation
+of Appendix~\ref{sec:m6-preliminary}; the radial isomorphism $L$ need
+not be an isometry.
+
+\begin{lemma}\label{lem:cg-two-losses}
+Let $W\subset\R^8$ have dimension six, and let $q_W$ be positive
+definite on $W$. There do not exist constant real symmetric operators
+$D,D'$ on $V$ and a nonzero real quadratic form $s$ on $W$ such that
+\begin{equation}\label{eq:cg-two-forms}
+ G(x)=q_W(x)D+s(x)D'\quad(x\in W),
+\end{equation}
+where $\rank s\le2$ and $D'$ has rank two and signature $(1,1)$.
+\end{lemma}
+\begin{proof}
+As $s,q_W$ are independent, the range of $s$ on the ellipsoid $q_W=1$ is
+a nondegenerate closed interval, and every $D+tD'$ on it is positive
+semidefinite of rank eight. By Lemma~\ref{lem:cl-a}, equality of the
+ranks gives these matrices a common kernel, endpoints included, so
+$B(x)$ has a fixed image $\mathcal F$ of dimension eight for every real
+$x\in W\setminus0$, and Lemma~\ref{lem:cl-b}(1) gives $\mathcal F=E$.
+
+By independence of $q_W,s$, the operators $D,D'$ are supported on $E$.
+The radical of $s$ has dimension at least four, and at a nonzero vector
+in it \eqref{eq:cg-two-forms} shows that $D|_E$ is positive definite. So
+the two nonzero eigenvalues of $D^{-1/2}D'D^{-1/2}|_E$ are
+$\alpha>0>\beta$, and determinants on $E$ give
+\[
+ \det(G(x)|_E)=\det(D|_E)\,q_W(x)^6
+   \bigl(q_W(x)+\alpha s(x)\bigr)\bigl(q_W(x)+\beta s(x)\bigr).
+\]
+The last two factors are positive on the radical of $s$, and neither
+vanishes on the connected set $W\setminus0$, because their product is
+positive there; so they are positive definite, irreducible real
+quadratics of rank six. Independence of $q_W,s$ and $\alpha\ne\beta$
+make the three quadratic factors pairwise nonassociate, so the last two
+occur to odd multiplicity. But in orthonormal coordinates on $E$ the
+matrix $B(x)$ is square and $\det(G(x)|_E)=(\det B(x))^2$, contradicting
+unique factorization in the real polynomial ring on $W$.
+\end{proof}
+
+Keep the coordinates $a=(x,z)\in W\oplus Z$, the forms $q,\rho,\ell$ and
+the sets $A_\pm,\Sigma$ of Appendix~\ref{sec:m6-preliminary}, and put
+$q_W(x)=|x|^2$, $U_+=\ker\ell$, $U_-=\ker\bar\ell$. As $\rho$ vanishes on
+$U_\pm$, $A_\pm=V(q)\cap\mathbb P(U_\pm)$, and
+$\Sigma=V(q_W)\subset\mathbb P(W_{\mathbb C})$. These quadrics have rank
+at least six, so their homogeneous coordinate rings are factorial
+\cite[Theorem~8.2, p.~26]{Samuel1964}, also with the additional
+transverse variable on either component.
+
+\begin{proposition}\label{prop:cg-real-gluing}
+Assume that on $A_+$ there are complex linear columns $p,r$ with
+$G=pr^T+rp^T$, that $G$ has generic rank two on $\Sigma$, and that its
+induced binary pairing there is hyperbolic over $\R(\Sigma)$. Then there
+exist real linear columns $\hat p,\hat r$ on $\R^8$ and constant real
+symmetric operators $D_0,D_1$ such that
+\begin{equation}\label{eq:cg-glued}
+ G=qD_0+\rho D_1+\hat p\hat r^T+\hat r\hat p^T.
+\end{equation}
+\end{proposition}
+\begin{proof}
+Write $p_0=p|_W$, $r_0=r|_W$. As $G$ has rank two on $\Sigma$, they are
+nonzero and independent over $\mathbb C(\Sigma)$ and span the two
+isotropic lines of the induced binary pairing; hyperbolicity over
+$\R(\Sigma)$ makes each line invariant under conjugation.
+
+Let $S_0=\mathbb C[W]/(q_W)$, and suppose first that $p_0$ is primitive
+over this factorial ring. Its conjugate is primitive and spans the same
+fraction-field line; the proportionality factor and its inverse have
+nonnegative valuation at every height-one prime, so the factor is a unit
+of $S_0$, hence a nonzero constant, of modulus one by conjugating twice.
+Rescale $p$ by a constant and $r$ inversely so that $p_0$ is real.
+Reality of $G$ on $\Sigma$ gives
+$p_0(r_0-\bar r_0)^T+(r_0-\bar r_0)p_0^T=0$, and $v\mapsto p_0v^T+vp_0^T$
+is injective (a nonzero coordinate of $p_0$, its diagonal entry and its
+row force $v=0$, as in the proof of Lemma~\ref{lem:cl-c}); so $r_0=\bar r_0$ in $S_0$. As the ideal $(q_W)$
+has no degree-one part, both restrictions are real linear columns on
+$W$. The argument is symmetric if $r_0$ is primitive.
+
+If neither restriction is primitive, homogeneity gives $p_0=fc$ and
+$r_0=gd$ with nonzero complex linear forms $f,g$ and independent
+constant vectors $c,d$, which conjugation invariance of each constant
+line lets us take real by rescaling $f,g$. Then $D'=cd^T+dc^T$ is real
+symmetric of rank two and signature $(1,1)$. Reality of $G$ on $\Sigma$
+implies $fg-\overline{fg}\in\mathbb Cq_W$; the left side has rank at
+most four and $q_W$ has rank six, so $s=fg$ is a real polynomial,
+nonzero and of rank at most two. Lifting the quadratic identity on
+$\Sigma$ gives $G(x,0)=q_W(x)D+s(x)D'$ with $D$ constant real symmetric,
+contrary to Lemma~\ref{lem:cg-two-losses}. So at least one restriction
+is primitive, and both are real.
+
+Choose a nonzero $\zeta\in U_+\cap Z_{\mathbb C}$. As $\zeta,\bar\zeta$
+are independent and the prescriptions commute with conjugation, there is
+a unique real linear column $\hat p$ with $\hat p|_W=p_0$,
+$\hat p(\zeta)=p(\zeta)$ and $\hat p(\bar\zeta)=\overline{p(\zeta)}$;
+define $\hat r$ similarly. These restrict
+to $p,r$ on $U_+$ and to their conjugates on $U_-$, so $G-\hat p\hat r^T-\hat r\hat p^T$
+vanishes on both component quadrics. In the factorial ring
+$\mathbb C[a]/(q)$ the distinct primes $\ell,\bar\ell$ satisfy
+$(\ell)\cap(\bar\ell)=(\ell\bar\ell)$, so the reduced union has
+quadratic ideal $\operatorname{span}_{\mathbb C}\{q,\rho\}$, and reality
+and symmetry give \eqref{eq:cg-glued} with real symmetric coefficients.
+\end{proof}
+
+For the transpose pencil the first hypothesis is
+Proposition~\ref{prop:m6-linear-extraction}, and the last two hold
+unless $G$ vanishes identically on $\Sigma$. By
+Lemma~\ref{lem:cp-complex-ranks}, $\rank G=2\rank B-8$ is even and at
+most two at every point of $\Sigma\subset A_+$. As $\Sigma$ is
+irreducible, either $G$ vanishes identically on $\Sigma$, the case of
+Proposition~\ref{prop:m6-zero-intersection}, or $G$ has generic rank two
+on $\Sigma$. In the latter case Lemma~\ref{lem:cl-k}, applied to the
+real-defined quadric $\Sigma$, makes the induced binary pairing
+hyperbolic over $\R(\Sigma)$.
+
+Finally, $u=(\hat p+\hat r)/\sqrt2$ and $v=(\hat p-\hat r)/\sqrt2$ turn the last term of
+\eqref{eq:cg-glued} into $uu^T-vv^T$. As
+$\operatorname{span}\{q,\rho\}=\operatorname{span}\{q,h\}$, this is the
+real balanced form required by Proposition~\ref{prop:balanced-alignment},
+whose Setting~(T) survives the real change of coefficient coordinates to
+$(x,z)$ (Appendix~\ref{sec:common-lemmas}). The sixfold relative
+eigenvalue is extreme in this conjugate configuration, so
+Proposition~\ref{prop:balanced-spectral-applications} supplies
+$\lambda_2<\lambda_7$, and Proposition~\ref{prop:balanced-alignment}
+gives $\operatorname{Im}B(a)=E$ for every nonzero real $a$.

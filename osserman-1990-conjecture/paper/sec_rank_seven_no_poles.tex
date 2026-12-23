@@ -1,0 +1,47 @@
+\subsection{The rank-seven indefinite case}
+\label{sec:nu7-no-poles}
+
+This subsection treats the five patterns left open by
+Theorems~\ref{thm:A}, \ref{thm:D} and~\ref{thm:E} in which a reduced
+Jacobi eigenvalue has multiplicity eight, namely $(8,4,3)$,
+$(8,3,3,1)$, $(8,3,2,2)$, $(8,3,2,1,1)$ and $(8,3,1^4)$, in the case where that eigenvalue is neither the
+smallest nor the largest.
+
+\begin{proposition}\label{prop:nu7-no-poles}
+Suppose the nonzero Jacobi rank is seven and $\Lambda$ is indefinite.
+At a regular anchor the rational matrix $F$ of
+\eqref{eq:cp-global-factor} has no divisorial pole.
+Consequently the tensor is Clifford.
+\end{proposition}
+\begin{proof}
+Here $\nu=7$ and $k=9$, so $P$ is $9\times7$. For $0\ne a\in\mathbb C^7$ let $s(a)=\rank B(a)$
+(Section~\ref{sec:coherent-transpose}); Lemma~\ref{lem:cp-complex-ranks}
+gives $s(a)\ge5$, and Lemma~\ref{lem:cp-L20} gives $s(a)=9$ for real
+$a\ne0$. Suppose there is a pole, and let $Q$ be an irreducible complex
+component of its hypersurface in $X^\perp_{\mathbb C}\cong\mathbb C^{15}$,
+of dimension fourteen (the argument is componentwise, so a quadratic
+that splits over $\mathbb C$ is no exception). The leading Laurent
+coefficient $W$ is nonzero and skew over its function field, of rank
+$r\ge2$. The closure of the incidence
+\[
+ \mathcal I=\overline{\{(Y,[a]):Y\text{ generic in }Q,
+                         \ [a]\in\mathbb P(\operatorname{Im}W(Y))\}}
+ \subset\mathbb C^{15}\times\mathbb P^6
+\]
+is irreducible of dimension $14+r-1\ge15$; let $\mathcal Z$ be the Zariski
+closure of its projection to $\mathbb P^6$ and $\alpha=\dim\mathcal Z$. By
+$PW=0$ in \eqref{eq:cp-residue}, $P(Y)a=0$ on $\mathcal I$; for fixed
+$[a]$ this is a linear space in $Y$ of dimension $15-s(a)$ (its
+annihilator is $\operatorname{Im}B(a)$). The fibre dimension theorem
+gives $15-\alpha\le\dim\mathcal I-\alpha\le15-s(a)$, so
+$5\le s(a)\le\alpha$ at a generic point of $\mathcal Z$.
+
+By $WHW^T=0$, $\mathcal Z$ lies in the smooth irreducible five-dimensional quadric
+$\mathcal N_H=\{[a]\in\mathbb P^6:a^THa=0\}$, $H=\Lambda^{-1}$. So
+$\alpha=5$ and $\mathcal Z=\mathcal N_H$. The Zariski-closed locus
+$\{s(a)\le5\}$ contains a dense subset of $\mathcal Z$, hence all of $\mathcal Z$; it has
+no real point, since the real rank is nine. So $\mathcal N_H$ has no
+real point, which contradicts the indefiniteness and nondegeneracy of
+$H$. There is therefore no pole, and Lemma~\ref{lem:cp-pole-free} makes
+the tensor Clifford.
+\end{proof}

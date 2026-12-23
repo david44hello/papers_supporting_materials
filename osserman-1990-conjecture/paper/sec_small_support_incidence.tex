@@ -1,0 +1,208 @@
+\subsection{Small supports and the residue-image incidence}
+\label{sec:si-support-incidence}
+
+We use the normalization of Section~\ref{sec:coherent-transpose}:
+$\nu\in\{7,8\}$, $k=16-\nu$, and the lower pencil
+$P(Y):\R^\nu\to\R^k$ is linear and generically injective for
+$Y\in X^\perp$, extended by $P(X)=0$; $N_g$ and $B(a)g=N_ga$ are as in
+\eqref{eq:cp-N}. By Lemma~\ref{lem:cp-L20}, for fixed real coefficient
+and output subspaces $U,T$,
+\begin{equation}\label{eq:si-fixed-output}
+ P(Y)U\subset T\text{ for all }Y,\quad U\ne0
+ \quad\Longrightarrow\quad T=\R^k.
+\end{equation}
+
+\subsubsection{Four- and five-dimensional quadratic supports}
+
+For a simple pole along a real irreducible polynomial $f$ (a quadric or
+a quartic), let $W$ be its nonzero skew residue over the fraction field
+of $\R[Y]/(f)$. Its \emph{real support} is the smallest constant real
+coefficient subspace whose extension to $\mathbb C$ or to the residue
+field contains $\operatorname{Im}W$; when $f$ splits over $\mathbb C$, it
+contains the residue images on both geometric components.
+
+\begin{lemma}\label{lem:si-small-support}
+A simple quadratic pole component with rank-two residue cannot have
+real support of dimension at most five, whatever other polar factors
+are present.
+\end{lemma}
+\begin{proof}
+Let the support lie in a fixed real $d$-space $U$. At the prime $(Q)$
+the kernel of $P|_U$ contains the rank-two residue image, so the
+rectangular Smith form has at least two positive valuations and every
+maximal $d$-minor of $P|_U$ is divisible by $Q^2$. Some such minor is
+nonzero by generic injectivity, and has degree $d$; thus $d\ge4$.
+
+If $d=4$, all maximal minors are constant multiples of $Q^2$, so their
+Pl\"ucker vector has a constant direction and $P(Y)U$ is one fixed
+real four-space, first generically, and then, the projection to a
+complement being polynomial, for every $Y$. This
+contradicts \eqref{eq:si-fixed-output}, as $k\ge8$.
+
+If $d=5$, the maximal minors give
+\begin{equation}\label{eq:si-linear-plucker}
+ \bigwedge\nolimits^5(P(Y)|_U)=Q(Y)^2\ell(Y)
+\end{equation}
+with $\ell$ a nonzero real linear map into $\bigwedge^5\R^k$. Its
+generic values are decomposable, and, the Pl\"ucker relations being
+polynomial, so are all its values. Two independent decomposable five-vectors with
+decomposable sum span five-spaces meeting in dimension four. Fix two
+members, with intersection $T_0$ and sum $T_1$: a third member meeting
+both in dimension four contains $T_0$ or lies in $T_1$, and a member
+containing $T_0$ but not in $T_1$ meets a member in $T_1$ not
+containing $T_0$ in dimension at most three, whereas any two members
+meet in dimension four. So the five-spaces are
+constant, or all contain the four-space $T_0$, or all lie in the
+six-space $T_1$. The first and last contradict
+\eqref{eq:si-fixed-output}. In the second, $P|_U$ modulo $T_0$ is a
+linear family of matrices of rank at most one, generically and then
+everywhere by its two-minors. By Lemma~\ref{lem:cl-j} either all
+$P(Y)U$ lie in a fixed five-space, or a fixed four-space $U_0\subset U$
+has $P(Y)U_0\subset T_0$ for all $Y$; both violate
+\eqref{eq:si-fixed-output}.
+\end{proof}
+
+\begin{proposition}[Isolated skew corrections]\label{prop:si-isolated-skew}
+Let $U\subset\R^\nu$ be a fixed real coefficient space of dimension at
+most five, and write $P_U=P|_U$ in a fixed orthonormal basis of $U$.
+If $\Gamma(Y)$ is a rational skew-symmetric endomorphism of $U$ and
+$P_U(Y)\Gamma(Y)$ is polynomial, then $\Gamma$ has no pole along an
+irreducible real quadratic.
+\end{proposition}
+\begin{proof}
+If $\Gamma$ had a pole of order $e>0$ at a quadratic $Q$, its leading
+coefficient $W=(Q^e\Gamma)\bmod Q$ would be nonzero and skew, hence of
+rank at least two, and polynomiality of $P_U\Gamma$ gives $P_UW=0$
+modulo $Q$. So $P_U$ has corank at least two
+there and every maximal minor is divisible by $Q^2$. The degree count,
+the constant-output case and the Pl\"ucker argument for $d=5$ in the
+proof of Lemma~\ref{lem:si-small-support} then apply unchanged, each
+giving a nonzero fixed coefficient subspace mapped by $P$ into a proper
+fixed output space, contrary to \eqref{eq:si-fixed-output}.
+\end{proof}
+
+\subsubsection{A real-irreducible quartic has full real support}
+
+\begin{lemma}\label{lem:si-quartic-support}
+For $\nu=8$, a simple real-irreducible quartic pole has real residue
+support of dimension eight, also when it splits into two conjugate
+complex quadratics.
+\end{lemma}
+\begin{proof}
+Let the quartic be $f$. Lemma~\ref{lem:cp-dvr-budget} and
+$\deg\det P=8$ give $\det P=cf^2$ with $c\ne0$; the nonzero simple skew
+residue has positive even rank, and the same budget forces rank two and
+Smith exponents $(1,1,0^6)$ at $(f)$. Every seven-minor is divisible
+by $f$, so $P^\sharp=\operatorname{adj}P/(cf)$ is a homogeneous cubic
+polynomial matrix with $P^\sharp P=PP^\sharp=fI$, and modulo $f$ its
+image is the two-dimensional kernel of $P$, which contains the image of
+the rank-two residue $W$ and therefore equals it. If a constant real row $b^T$ annihilates the real support
+of $W$, it annihilates $P^\sharp$ modulo $f$; the entries of
+$b^TP^\sharp$ have degree three $<\deg f$, so $b^TP^\sharp=0$, and
+multiplying by $P$ gives $fb^T=0$, so $b=0$.
+\end{proof}
+
+\subsubsection{Dimension and rank of the closed image}
+
+From now on $\nu=k=8$ and $H=\Lambda^{-1}$ is indefinite. Put
+$h(a)=a^THa$ and $G(a)=B(a)B(a)^T$. Fix one irreducible complex pole
+hypersurface $Z\subset\mathbb P(X^\perp_{\mathbb C})=\mathbb P^{14}$
+with generic residue rank two, let $\mathcal I$ be the closure of its
+projectivized residue-image bundle in $Z\times\mathbb P^7$, and let $A$
+be the image of $\mathcal I$ in $\mathbb P^7$. Both are irreducible,
+$\dim\mathcal I=13+1=14$ (the fibres over $Z$ are projective lines);
+write $\alpha=\dim A$ and let $s$ be the generic
+rank of $B(a)$ on $A$; we say that the pole component has \emph{type}
+$(\alpha,s)$.
+
+\begin{lemma}\label{lem:si-incidence}
+One has $4\le s\le\alpha\le5$. Moreover $A$ has no real point,
+$A\subset V(h)$, and $\rank G(a)=2\rank B(a)-8$ for every nonzero
+complex $a$.
+\end{lemma}
+\begin{proof}
+The rank identity and $s\ge4$ are Lemma~\ref{lem:cp-complex-ranks}. The
+residue identities \eqref{eq:cp-residue} give $A\subset V(h)$, so
+$\alpha\le6$, and put every fibre of $\mathcal I\to A$ inside
+$L_a=\{[Y]\in\mathbb P^{14}:P(Y)a=0\}$. The map $Y\mapsto P(Y)a$ has
+transpose $B(a)$ (as $P(X)=0$), so generically $\dim L_a=14-s$; the
+generic fibre has dimension $14-\alpha$, whence $s\le\alpha$. The
+minors giving $\rank B\le\alpha$ vanish generically on $A$, hence on
+all of $A$; a nonzero real coefficient gives rank eight
+(Lemma~\ref{lem:cp-L20}), so $A$ has no real point. If $\alpha=6$, $A$
+would be the irreducible sixfold $V(h)$, which has real points since
+$h$ is indefinite. Hence $\alpha\le5$.
+\end{proof}
+
+\subsubsection{Full real support with \texorpdfstring{$\alpha=5$ and $s=4$}{α = 5 and s = 4}}
+
+\begin{proposition}\label{prop:si-five-four}
+Let a simple irreducible real quadratic or quartic pole have total
+real residue support eight. If a complex residue-image component has
+$\alpha=5$ and $s=4$, then $\operatorname{Im}B(a)=E_X$ for every real
+$a\ne0$.
+\end{proposition}
+\begin{proof}
+The rank identity makes $G=0$ on the image $A$. If the real pole
+polynomial is geometrically irreducible, conjugation preserves its
+unique component, so $A$ is real-defined, and its span, a real-defined
+space containing the residue image, is $\mathbb P^7$ by total support
+eight. For such $A$ the bound $\deg A\ge1+\operatorname{codim}A$ for
+nondegenerate varieties \cite[p.~1, $(*)$]{EGHP2004} gives
+$\deg A\ge3$, and a generic transverse real complementary plane meets
+the real-pointless $A$ in conjugate pairs, so $\deg A\ge4$. If every
+entry of $G$ is a multiple of $h$, evaluation at a nonzero real
+$h$-null vector contradicts rank eight. Otherwise choose a real entry
+$f$ independent of $h$. The complete intersection $V(h,f)$ has degree
+four and contains $A$; being Cohen--Macaulay it is unmixed, and since
+$\deg V(h,f)=4\le\deg A$, $A$ is its only component, with multiplicity
+one, so $(h,f)$ is generically reduced and unmixed, hence radical, and
+its degree-two part is $\Span(h,f)$.
+Lemma~\ref{lem:scalar-span-fixed-image} and
+Remark~\ref{rem:scalar-span-radial} give the claim.
+
+Otherwise the real pole polynomial, being real irreducible, has exactly
+two conjugate irreducible factors, with images $A,\overline A$ spanning
+$U,\overline U$; total real support eight means
+$U+\overline U=\mathbb C^8$. Both images are fivefolds on which $G$
+vanishes. Put $d=\dim_{\mathbb C}U$. If $d\le6$, then, $A$ being a
+fivefold, $d=6$ and $A=\mathbb P(U)$, and
+$U\cap\overline U$ is conjugation-invariant of dimension at least four,
+so it contains a real point of $A$, contrary to
+Lemma~\ref{lem:si-incidence}. If $d=7$, $h|_U$ has rank at least
+six and its irreducible quadric fivefold is $A$; the spans are distinct
+hyperplanes $\ell=0$, $\overline\ell=0$, and the two quadrics exhaust
+the degree-four complete intersection $V(h,\ell\overline\ell)$, their
+reduced union by unmixedness, whose quadratic ideal has scalar span
+two; Lemma~\ref{lem:scalar-span-fixed-image} and
+Remark~\ref{rem:scalar-span-radial} apply again. If $d=8$
+and $A=\overline A$, the first paragraph applies; if $d=8$ and they are
+distinct, each has degree at least three \cite[p.~1, $(*)$]{EGHP2004},
+so an entry $f$ independent of $h$ would put a union of degree at least
+six inside $V(h,f)$ of degree four, and all entries are multiples of
+$h$, already excluded.
+\end{proof}
+
+On a nonempty real open set of anchors this gives
+\eqref{eq:m03-ck} by Lemma~\ref{rem:m03-scope}, so
+Lemma~\ref{lem:m03-closed-kernel} applies, and
+Proposition~\ref{prop:gramconditional}(2) makes $R$ Clifford
+(Section~\ref{sec:assembly}).
+
+\subsubsection{Saturated fibres}
+
+\begin{lemma}\label{lem:si-saturated-fibres}
+For the incidence above, suppose $\alpha=s$. For generic $a\in A$ the
+fibre $\mathcal I_a$ is the whole projective linear space $L_a$.
+Consequently two distinct complex pole hypersurfaces with this equality
+cannot have the same residue image.
+\end{lemma}
+\begin{proof}
+The closed fibre $\mathcal I_a\subset L_a$ has dimension
+$14-\alpha=14-s=\dim L_a$ at a generic point, and a proper closed subset
+of an irreducible projective linear space has smaller dimension. If two
+pole incidences had the same image and satisfied the equality, their
+fibres would agree over a common dense open subset of $A$, so their
+irreducible closures, and their projections to $\mathbb P^{14}$, would
+agree, and the two pole hypersurfaces would coincide.
+\end{proof}

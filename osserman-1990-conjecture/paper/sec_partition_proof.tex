@@ -1,0 +1,45 @@
+\subsection{Proof of Lemma~\ref{lem:asm-partition} and Galois arguments}\label{sec:partition-proof}
+
+\begin{proof}
+All objects have bounded degree in $(x,y)$, where $x$ is the anchor and
+$y\perp x$, so each invariant listed in Section~\ref{sec:pole-invariants}
+takes only finitely many values. The geometric invariants (number,
+degrees, dimensions and spans of the residue images, $\alpha$ and $s$)
+are constructible functions of $x$ \cite[\S9.7]{EGAIV3}, as in
+Remark~\ref{rem:asm-galois}, and a constructible set defined over $\R$
+has a semialgebraic set of real points. Include the image and
+kernel frames at $x$ as auxiliary real variables, constrained by the
+polynomial orthonormality and spectral equations; by frame
+independence, existential and universal quantification over the frames
+give the same predicate. Ranks and signatures are sign conditions on
+minors; a factorization of bounded degree is a system of coefficient
+equations with auxiliary real and imaginary coefficients; the absence
+of real points, the positive pencil member and its relative
+multiplicities are quantified polynomial conditions. So each value of
+each invariant is a first-order formula over $\R$ in $x$, and by
+Tarski--Seidenberg elimination \cite[Chapter~2]{BCR1998}
+each such set is semialgebraic and the common refinement is finite.
+Outside the union of the zero sets of the finitely many nonzero
+polynomials in quantifier-free descriptions of the $\mathcal U_j$, membership in
+each $\mathcal U_j$ is locally constant; a finite union of proper real zero sets
+contains no nonempty open set, so some point of $U_0$ has a
+neighbourhood inside one $\mathcal U_j$.
+\end{proof}
+
+\begin{remark}[Galois arguments]\label{rem:asm-galois}
+Several branch results use the action of a Galois group on the
+geometric factors of the pole data over $\R(x)$. Irreducibility over
+$\R(x)$, or a particular orbit, need not survive at a real anchor
+($y^2-x_1$ is irreducible over $\R(x)$ but splits over $\R$ when
+$x_1>0$). What persists, after a finite algebraic cover and the removal
+of a proper algebraic subset, are the geometric components and their
+algebraic invariants (ranks, degrees, spans and $(\alpha,s)$): the
+number of geometric irreducible components of the fibres of a morphism
+of finite type, and these invariants of the components, are
+constructible functions on the base \cite[\S9.7]{EGAIV3}. So if
+Galois transitivity forces such an invariant to be equal on all
+conjugate geometric factors, the equality persists at the specialized
+anchors, even where real conjugation orbits split; real splittings and
+signatures are recorded by Lemma~\ref{lem:asm-partition}. This is the
+only form in which Galois transitivity is used.
+\end{remark}

@@ -1,0 +1,130 @@
+
+\subsection{Exclusion of a simple quadratic pole of residue rank four}
+\label{sec:sr4-exclusion}
+
+We use the rank-eight construction of Section~\ref{sec:coherent-transpose}
+with $\Lambda$ indefinite, so $H=\Lambda^{-1}$ is a nondegenerate
+indefinite form on $\R^8$. The lower pencil $P(Y)$ is a generically
+invertible linear $8\times8$ matrix, $\Omega$ is skew with $P\Omega$
+polynomial, and the leading Laurent coefficient $W$ at a pole satisfies $PW=0$ and
+$WHW^T=0$ by \eqref{eq:cp-residue}. By
+Proposition~\ref{prop:rp-denominator-types}, a real irreducible
+quadratic pole factor $Q$ is, up to sign, positive semidefinite of rank
+$r_Q\ge2$.
+
+\begin{proposition}\label{prop:sr4-exclusion}
+Let $\nu=8$ with $H$ indefinite, and let $X$ be a regular real anchor
+at which Proposition~\ref{prop:rp-denominator-types} applies. A simple
+pole of $\Omega$ along a real irreducible positive semidefinite
+quadratic $Q$ cannot have skew residue rank four over the fraction
+field of $\R[Y]/(Q)$.
+\end{proposition}
+
+\begin{proof}
+\emph{A linear companion.}
+By Lemma~\ref{lem:cp-dvr-budget}, $Q^4$ divides $\det P$; both have
+degree eight, so $\det P=cQ^4$ with $c\ne0$. At the prime $(Q)$ the
+four-dimensional residue image lies in $\ker P$, so at least four Smith
+exponents are positive; their sum is four ($\det P=cQ^4$), so they are
+four ones and four zeros, and every seven-minor is divisible by
+$Q^3$. Hence $P^\sharp=\operatorname{adj}P/(cQ^3)$ is a real linear
+matrix with $PP^\sharp=P^\sharp P=QI$, and modulo $Q$ it has rank four
+and $\operatorname{Im}P^\sharp=\ker P=\operatorname{Im}W$. As $W$ is
+skew, $WHW^T=0$ says that this image is $H$-isotropic, so
+$(P^\sharp)^THP^\sharp=QH_0$ with $H_0$ constant. (These arguments take
+place over the real prime $(Q)$; they also apply when a rank-two $Q$
+splits over $\mathbb C$.) Choose $e$ with $Q(e)=1$
+and replace $P,P^\sharp$ by $P(e)^{-1}P,\ P^\sharp P(e)$; this does not
+change $H$, both matrices are now $I$ at $e$, and evaluating
+$(P^\sharp)^THP^\sharp=QH_0$ at $e$ gives $H_0=H$:
+\begin{equation}\label{eq:sr4-normalized}
+ PP^\sharp=P^\sharp P=QI,\qquad (P^\sharp)^THP^\sharp=QH,\qquad P(e)=P^\sharp(e)=I.
+\end{equation}
+In coordinates with $Q=x_0^2+y_1^2+\cdots+y_{r_Q-1}^2$, $e$ the first
+basis vector and $z_j$ spanning the radical of $Q$,
+\eqref{eq:sr4-normalized} gives
+\[
+ P=x_0I+\sum_{i=1}^{r_Q-1}y_iC_i+\sum_jz_jD_j,\qquad
+ P^\sharp=x_0I-\sum_{i=1}^{r_Q-1}y_iC_i-\sum_jz_jD_j,
+\]
+where the $C_i$ are $H$-skew, square to $-I$ and anticommute, and every
+$D\in\mathcal D=\operatorname{span}_\R\{D_j\}$ is $H$-skew, satisfies
+$D^2=0$, and anticommutes with every $C_i$ and every member of
+$\mathcal D$.
+
+\emph{A dimension bound.}
+Let $g_X$ be the unit vector with $K_Xg_X=X$
+(Section~\ref{sec:coherent-transpose}). The radial identity
+\eqref{eq:cp-radial-skew} reads $g_X^TP(Y)=-Y^TM_X$, whose values fill
+$\R^8$ as $Y$ ranges over $X^\perp$, since $M_X$ is an orthonormal
+frame. This survives the row change, so the coefficient matrices of
+$P$ span at least eight dimensions:
+\begin{equation}\label{eq:sr4-radical-lower-bound}
+ 8\le r_Q+\dim\mathcal D.
+\end{equation}
+
+\emph{Signatures.}
+Averaging a positive metric over the signed monomials in the $C_i$
+gives an invariant metric, for which the operator representing $H$
+commutes with the $C_i$; its eigenspaces are therefore modules. A single
+generator makes their dimensions even, two generators make them
+multiples of four, and four make them multiples of eight ($C_1C_2C_3$ is an
+involution commuting with $C_1,C_2,C_3$ and anticommuting with $C_4$; its
+two eigenspaces are quaternionic under $C_1,C_2$ and exchanged by $C_4$). As $H$ is indefinite on $\R^8$,
+$r_Q\le4$, and up to sign either $H$ has signature $(2,6)$ and
+$r_Q=2$, or $H$ has signature $(4,4)$ and $r_Q\in\{2,3,4\}$.
+
+\emph{Antilinear skew maps.}
+Identify $\R^8=\mathbb C^4$ by $J=C_1$. Then $H$ is the real part of a
+Hermitian form whose signature is half the real signature; in a complex
+basis its matrix $S_H$ may be chosen real diagonal or real hyperbolic. A map
+anticommuting with $J$ is $D(v)=\Theta\overline v$, and $H$-skewness reads
+$S_H\Theta+\Theta^TS_H=0$, so $S_H\Theta$ is a complex alternating matrix; its rank is even,
+and the real rank of $D$ is twice the complex rank of $\Theta$, hence a
+multiple of four. Since $D^2=0$ and $D$ is $H$-skew, the image of $D$ is
+totally $H$-isotropic, so its rank is at most the real Witt index of $H$.
+
+\emph{Signature $(2,6)$.}
+The Witt index is $2$, so every $D\in\mathcal D$ is zero; $\mathcal D=0$
+contradicts \eqref{eq:sr4-radical-lower-bound} with $r_Q=2$.
+
+\emph{Signature $(4,4)$, $r_Q=2$.}
+Let $0\ne D_0\in\mathcal D$ (if $\mathcal D=0$,
+\eqref{eq:sr4-radical-lower-bound} already fails). By the paragraph on antilinear skew maps, $D_0$ has real rank four, so
+$L=\operatorname{Im}D_0=\ker D_0$ is a $J$-invariant maximal isotropic
+subspace. In a hyperbolic basis adapted to $L$ and an isotropic
+complement, the invertible upper-right block of $\Theta_0$ is alternating,
+and a change of basis of $L$ (with the dual change on the complement)
+gives
+\[
+ S_H=\begin{bmatrix}0&I_2\\I_2&0\end{bmatrix},\quad
+ \Theta_0=\begin{bmatrix}0&J_2\\0&0\end{bmatrix},\quad
+ J_2=\begin{bmatrix}0&1\\-1&0\end{bmatrix}.
+\]
+Every $D\in\mathcal D$ preserves $L$, by $DD_0=-D_0D$; skewness gives
+$\Theta=\left[\begin{smallmatrix}\Theta_{11}&\Theta_{12}\\0&-\Theta_{11}^T\end{smallmatrix}\right]$ with
+$\Theta_{12}^T=-\Theta_{12}$, and $DD_0=-D_0D$ gives
+$\Theta_{11}J_2=J_2\overline{\Theta}_{11}^{\,T}$, whose solutions are
+$\Theta_{11}=\left[\begin{smallmatrix}a&ib\\ic&\overline a\end{smallmatrix}\right]$
+with $a\in\mathbb C$, $b,c\in\R$. The block
+$\Theta_{11}\overline{\Theta}_{11}=(|a|^2+bc)I_2$
+of $D^2$ vanishes; the form $|a|^2+bc$ has signature $(3,1)$, so the
+image of the real linear map $D\mapsto\Theta_{11}$ is a linear subspace of its null
+cone, hence has dimension at most one, and its kernel, where $\Theta_{11}=0$ and
+$\Theta_{12}=fJ_2$ with $f\in\mathbb C$, has dimension at most two. Thus $r_Q+\dim\mathcal D\le5$, a
+contradiction.
+
+\emph{Signature $(4,4)$, $r_Q\in\{3,4\}$.}
+Put $J'=C_1C_2$ and $T=-J'D$ for $D\in\mathcal D$. As $J'$ and $D$ are
+$H$-skew, $D$ commutes with $J'$, and both anticommute with $C_1,C_2$,
+the map $T$ is $H$-self-adjoint, satisfies $T^2=0$ and commutes with
+$C_1,C_2$, so it is quaternionic-linear. The form $H$ is the real part of
+a quaternionic Hermitian form of signature $(1,1)$, and in a quaternionic
+basis with that form diagonal,
+$T=\left[\begin{smallmatrix}a&b\\-\overline b&d\end{smallmatrix}\right]$
+with $a,d\in\R$, $b\in\mathbb H$. Nilpotence gives zero real trace,
+$4(a+d)=0$, so $d=-a$ and $T^2=(a^2-|b|^2)I_2$. The real linear image of
+$\mathcal D$ lies in the null cone of this form of signature $(1,4)$ and
+hence has dimension at most one; the map $D\mapsto-J'D$ is injective, so
+$\dim\mathcal D\le1$ and $r_Q+\dim\mathcal D\le5$, a contradiction.
+\end{proof}

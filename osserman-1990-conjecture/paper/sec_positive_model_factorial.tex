@@ -1,0 +1,98 @@
+\subsection{Positive quadratic models and the factorial case}
+\label{sec:positive-factorial}
+
+Throughout, $\nu=8$ and the anchor is regular (Section~\ref{sec:coherent-transpose}).
+By Proposition~\ref{prop:db-single}(1), a real-defined, geometrically
+integral, full-span residue fivefold is a complete intersection
+$A=V(h,f)\subset\mathbb P^7_{\mathbb C}$ of two real quadrics, with $h$
+nondegenerate and indefinite, and $A$ has no real point.
+
+\begin{proposition}\label{prop:pf-positive-model}
+There is a positive definite real quadric $q$ with
+$\operatorname{span}_{\R}\{h,f\}=\operatorname{span}_{\R}\{h,q\}$.
+Every eigenvalue of $h$ relative to $q$ has multiplicity at most five.
+Both $A$ and its affine cone are normal.
+\end{proposition}
+\begin{proof}
+The forms $h$ and $f$ have no common nonzero real zero, since $A$ has
+no real point. As they are forms in $8\ge3$ variables, the theorem of
+Finsler and Calabi \cite{Finsler1937,Calabi1964} gives a positive
+definite combination $q=c_1h+c_2f$. Indefiniteness of $h$ forces
+$c_2\ne0$.
+
+In real coordinates with $q=\sum_{i=1}^8a_i^2$ and
+$h=\sum_{i=1}^8\lambda_ia_i^2$, the $\lambda_i$ are real and nonzero.
+If an eigenvalue $\lambda$ had multiplicity at least six, the nonzero
+quadric $h-\lambda q$ would have rank at most two, hence would factor
+over $\mathbb C$ into two linear forms, possibly equal; as
+$(h,f)=(h,f_A)$ is the prime ideal of the affine cone of $A$
+(Appendix~\ref{sec:db}), one factor would lie in it, contradicting full
+span. By the Jacobian criterion the projective singular locus is the
+union of the sets $\mathbb P(W_\lambda)\cap V(q)$ over the relative
+eigenspaces $W_\lambda$; an eigenspace of dimension $m\ge2$ contributes
+dimension $m-2$, and one of dimension one contributes nothing.
+So the projective singular locus has dimension at most three, and that
+of the six-dimensional affine cone, vertex included, at most four. Both
+spaces are therefore regular in codimension one; as integral complete
+intersections they are Cohen--Macaulay, hence satisfy Serre's second
+condition, and Serre's normality criterion applies.
+\end{proof}
+
+\begin{proposition}\label{prop:pf-factorial-cone}
+If every relative eigenspace has dimension at most three, the standard
+graded cone ring $S=\mathbb C[a_1,\ldots,a_8]/(h,q)$ is a unique
+factorization domain.
+\end{proposition}
+\begin{proof}
+The calculation above now bounds the singular locus of the affine cone
+by dimension two. As $\dim S=6$, every localization at a prime of height
+at most three is regular, hence factorial
+\cite[Ch.~2, Theorem~1.6, p.~40]{Samuel1964}. The local
+complete-intersection factoriality theorem (Grothendieck's theorem, in
+the form \cite[\S8, Remark~3 following Theorem~8.2, p.~27]{Samuel1964})
+applies to $S_{\mathfrak m}$, $\mathfrak m=S_{>0}$ the vertex maximal
+ideal: its localizations at primes of height at most three are
+factorial. Finally, for the divisor class groups,
+$\operatorname{Cl}(S)\to\operatorname{Cl}(S_{\mathfrak m})$
+is an isomorphism for this positively graded normal domain
+\cite[Proposition~7.4, p.~21]{Samuel1964}; the target is zero, so the
+normal Noetherian domain $S$ is factorial.
+\end{proof}
+
+\begin{proposition}\label{prop:pf-factorial-normal-form}
+In the factorial case of Proposition~\ref{prop:pf-factorial-cone},
+suppose the quadratic transpose Gram $G=B(a)B(a)^T$ of
+Lemma~\ref{lem:si-incidence} has generic rank two on $A$ (so that, by
+Lemma~\ref{lem:cl-k}, its generic transpose kernel is a totally
+isotropic three-space for the standard eight-form). Then, as an ambient real quadratic matrix,
+$G=hD_0+qD_1+uu^T-vv^T$ (balanced) or $G=hD_0+qD_1+cb^T+bc^T$ with
+$c\ne0$ (unbalanced), where $D_0,D_1$ are constant real symmetric
+matrices and the columns have the degrees of
+Lemma~\ref{lem:cl-c}.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:cl-k}, applied to $A$ and to its affine cone, the
+pairing $\langle Gx,Gx'\rangle=x^TGx'$ induced by $G$ on its image is
+hyperbolic over the real function field, and its two isotropic lines
+are individually real-defined.
+
+The saturated modules of the two isotropic lines are rank-one reflexive
+modules over the normal domain $S$ (the intersections of their
+height-one localizations inside their fraction-field lines).
+Factoriality makes their divisor classes zero, so they are principal.
+As $S$ is normal, so is its conjugation-fixed subring $S_\R$, and
+Lemma~\ref{lem:cl-c} applies. Lift its homogeneous
+columns to ambient real polynomials; the difference between $G$ and the
+lift has degree two and lies in $(h,q)$, so it is $hD_0+qD_1$ with
+constant real symmetric $D_0,D_1$.
+\end{proof}
+
+For the full eight-coefficient pencil, Proposition~\ref{prop:zs-unbalanced},
+on the eight-dimensional coefficient space, applies to the unbalanced
+form, and Proposition~\ref{prop:balanced-alignment} applies to the
+balanced form, since relative multiplicities at most three imply
+$\lambda_2<\lambda_7$. Thus $\operatorname{Im}B(a)=E_X$ for every real
+$a\ne0$ at every anchor of this case; on a real open set of such anchors
+Lemmas~\ref{rem:m03-scope} and~\ref{lem:m03-closed-kernel}
+and Proposition~\ref{prop:gramconditional}(2) make $R$ Clifford
+(Section~\ref{sec:assembly}).
