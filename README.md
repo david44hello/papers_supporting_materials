@@ -11,3 +11,15 @@ One folder per paper. Click a folder to see what it holds and how to check it.
 - [smale-mean-value-constant/](smale-mean-value-constant/) - Smale's mean value constant exceeds 1.1559. The paper: https://doi.org/10.5281/zenodo.23731801
 
 Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+
+<!-- TIMESTAMP_PROOFS_START -->
+## Cryptographic Timestamp Proofs
+
+Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
+
+- **`osserman-1990-conjecture/timestamps/v5`** — [`timestamps/osserman-1990-conjecture/timestamps/v5/TIMESTAMP_PROOF.md`](timestamps/osserman-1990-conjecture/timestamps/v5/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/osserman-1990-conjecture/timestamps/v5/SHA256SUMS.txt`](timestamps/osserman-1990-conjecture/timestamps/v5/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-23 01:35:11 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-23 01:35 UTC`)
+
+Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
+
+*Verify independently:* drag any `.ots` file together with its certified file onto [opentimestamps.org](https://opentimestamps.org), or verify any `.tsr` file with `openssl ts -verify`.
+<!-- TIMESTAMP_PROOFS_END -->
