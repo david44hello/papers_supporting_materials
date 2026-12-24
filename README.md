@@ -10,7 +10,7 @@ One folder per paper. Click a folder to see what it holds and how to check it.
 - [osserman-1990-conjecture/](osserman-1990-conjecture/) - The Osserman (1990) conjecture is fully resolved. The paper: https://doi.org/10.5281/zenodo.23744914
 - [smale-mean-value-constant/](smale-mean-value-constant/) - Smale's mean value constant exceeds 1.1559. The paper: https://doi.org/10.5281/zenodo.23731801
 
-Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+Copyright (C) Dave Goel 2026--now. The paper (`osserman-1990-conjecture/paper/`): All rights reserved. All other files: Licensed under the Apache License 2.0; see LICENSE.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
